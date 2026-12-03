@@ -137,7 +137,8 @@
 .ct-text-button { min-height: 44px; padding: 0 2px; border: 0; background: none; color: var(--green); font: 600 13px var(--sans); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .ct-text-button:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 2px; }
 .ct-figure figcaption code { font: 500 .92em var(--mono); }
-.ct-keys { margin-left: auto; font: 500 12px/1.5 var(--mono); color: var(--muted); white-space: nowrap; }
+.ct-keys { margin-left: auto; font: 500 13px/1.5 var(--mono); color: var(--muted); white-space: nowrap; }
+@media (pointer: coarse) { .ct-keys { display: none; } }
 .home-page .ct-figure figcaption { margin-top: 14px; padding-inline: 2px; max-width: 68ch; color: var(--ink); }
 .ct-figure figcaption strong { font-weight: 600; }
 .home-page .ct-credit { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-top: 6px; padding-inline: 2px; max-width: none; font: 500 12px/1.6 var(--mono); color: var(--muted); }
@@ -247,8 +248,7 @@
   .ct-presets span { height: 40px; }
   .ct-mark-window { top: 8px; }
   .ct-hu { margin-inline: 10px; }
-  .slice-control { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; padding-top: 8px; }
-  .slice-label,
+  .slice-control { grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px 12px; padding-top: 8px; }
   .ct-keys { display: none; }
   .ct-scrub { --ct-thumb: 20px; height: 44px; }
   .ct-scrub-track,
@@ -301,7 +301,8 @@
 .phantom-panels figure { margin: 0; min-width: 0; }
 .phantom-well { aspect-ratio: 1; background: var(--well); border-radius: 4px; overflow: hidden; }
 .phantom-well canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
-.phantom-well-sinogram canvas { image-rendering: auto; }
+.phantom-well-sinogram canvas,
+.phantom-well-display canvas { image-rendering: auto; }
 .phantom-panels figcaption { display: grid; gap: 2px; margin-top: 10px; }
 .phantom-panels figcaption strong { font-size: 14px; font-weight: 600; }
 .phantom-panels figcaption span { font: 500 12px/1.5 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }

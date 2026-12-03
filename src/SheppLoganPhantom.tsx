@@ -3,6 +3,8 @@ import { displayRange, filteredBackProjection, phantomImage, projectionAngles, r
 import type { AmplitudeSet, ReconFilter } from './sheppLogan'
 
 const SIZE = 160
+// The analytic phantom is drawn at twice the RMSE grid so the skull ellipse edge stays smooth.
+const DISPLAY_SIZE = 320
 const filters: { id: ReconFilter; label: string }[] = [
   { id: 'ramp', label: 'Ramp' },
   { id: 'hann', label: 'Hann' },
@@ -52,6 +54,7 @@ export default function SheppLoganPhantom() {
   }, [active])
 
   const phantom = useMemo(() => (active ? phantomImage(SIZE, amplitudeSet) : null), [active, amplitudeSet])
+  const phantomDisplay = useMemo(() => (active ? phantomImage(DISPLAY_SIZE, amplitudeSet) : null), [active, amplitudeSet])
   const angles = useMemo(() => projectionAngles(projections, angleRange), [projections, angleRange])
   const sino = useMemo(() => (active ? sinogram(SIZE, amplitudeSet, angles) : null), [active, amplitudeSet, angles])
   const recon = useMemo(() => (sino ? filteredBackProjection(sino, SIZE, angles, filter) : null), [sino, angles, filter])
@@ -59,8 +62,8 @@ export default function SheppLoganPhantom() {
   const range = displayRange[amplitudeSet]
 
   useEffect(() => {
-    if (phantom) paint(phantomCanvas.current, phantom, SIZE, SIZE, range)
-  }, [phantom, range])
+    if (phantomDisplay) paint(phantomCanvas.current, phantomDisplay, DISPLAY_SIZE, DISPLAY_SIZE, range)
+  }, [phantomDisplay, range])
   useEffect(() => {
     if (!sino) return
     let peak = 0
@@ -123,8 +126,8 @@ export default function SheppLoganPhantom() {
 
         <div className="phantom-panels">
           <figure>
-            <div className="phantom-well"><canvas ref={phantomCanvas} width={SIZE} height={SIZE} role="img" aria-label={`Shepp–Logan phantom, ${amplitudeSet} amplitudes, ${SIZE} by ${SIZE} samples`} /></div>
-            <figcaption><strong>Phantom f(x, y)</strong><span>x, y ∈ [−1, 1] · {SIZE}² · {windowLabel}</span></figcaption>
+            <div className="phantom-well phantom-well-display"><canvas ref={phantomCanvas} width={DISPLAY_SIZE} height={DISPLAY_SIZE} role="img" aria-label={`Shepp–Logan phantom, ${amplitudeSet} amplitudes, drawn at ${DISPLAY_SIZE} by ${DISPLAY_SIZE}; RMSE uses ${SIZE} by ${SIZE} samples`} /></div>
+            <figcaption><strong>Phantom f(x, y)</strong><span>x, y ∈ [−1, 1] · {DISPLAY_SIZE}² · {windowLabel}</span></figcaption>
           </figure>
           <figure>
             <div className="phantom-well phantom-well-sinogram"><canvas ref={sinogramCanvas} width={SIZE} height={projections} role="img" aria-label={`Sinogram, ${projections} projections over ${angleRange} degrees`} /></div>

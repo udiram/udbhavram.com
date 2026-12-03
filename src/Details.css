@@ -305,7 +305,7 @@
 .pub-tag{font:500 12px/1.4 var(--mono);color:var(--muted);white-space:nowrap}
 .pub-plate{display:grid;place-items:center;width:100%;max-width:var(--pub-plate-max);padding:16px;border:1px solid var(--line);border-radius:6px;background:var(--plate);cursor:zoom-in}
 .pub-plate:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.pub-plate img{display:block;width:100%;height:auto;object-fit:contain}
+.pub-plate img{display:block;width:100%;height:auto;object-fit:contain;background:var(--plate)}
 .pub-caption{margin-top:12px;padding-inline:2px;color:var(--ink)}
 .pub-figure .pub-caption p{max-width:72ch;font-size:14px;line-height:1.65;color:inherit}
 .pub-figure .pub-caption .pub-credit{font:500 12px/1.6 var(--mono);color:var(--muted)}
