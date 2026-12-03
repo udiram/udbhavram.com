@@ -12,7 +12,18 @@ const base = `http://127.0.0.1:${server.address().port}`
 const browser = await chromium.launch({ headless: true, channel: process.env.PLAYWRIGHT_CHANNEL || 'chrome' })
 const evidence = process.env.EVIDENCE_DIR
 if (evidence) await fs.mkdir(evidence, { recursive: true })
-const ctManifest = JSON.parse(await fs.readFile(new URL('../public/assets/ct-spleen/manifest.json', import.meta.url), 'utf8'))
+const publicFile = file => new URL(`../public${file}`, import.meta.url)
+const ctManifest = JSON.parse(await fs.readFile(publicFile('/assets/ct-s0011/manifest.json'), 'utf8'))
+const ctDisplay = ctManifest.display
+const frameLabels = async index => JSON.parse(await fs.readFile(publicFile(ctManifest.frames[index].labels), 'utf8')).contours
+const frameHu = async index => {
+  const bytes = await fs.readFile(publicFile(ctManifest.frames[index].hu))
+  return new Int16Array(bytes.buffer, bytes.byteOffset, bytes.byteLength / 2)
+}
+// Grey level the page must paint for a stored HU value under window W/L (canvas bytes round like Uint8ClampedArray).
+const windowed = (hu, width, level) => new Uint8ClampedArray([((hu - (level - width / 2)) / width) * 255])[0]
+const defaultGroups = ctManifest.groups.filter(group => group.defaultOn)
+const visibleStructures = groups => ctManifest.groups.filter(group => groups.includes(group.id)).flatMap(group => group.structures)
 
 try {
   for (const width of [1440, 1024, 768, 390, 320]) {
@@ -60,7 +71,17 @@ try {
     assert.equal(Number(await slider.inputValue()), initialSlice + 1, 'keyboard changes the real CT slice')
     assert.equal(await page.locator('.ct-canvas').getAttribute('data-slice'), String(initialSlice + 1), 'slice state reaches the rendered CT')
     assert.equal(await slider.getAttribute('max'), String(ctManifest.frames.length - 1))
-    assert.match(await page.locator('.ct-figure figcaption').innerText(), /Medical Segmentation Decathlon/)
+    assert.equal(await page.locator('.ct-figure figcaption').innerText(), 'Axial CT with official organ labels. Case s0011, TotalSegmentator dataset v2.0.1 (Wasserthal et al.), CC BY 4.0. De-identified public research data, not for diagnosis.')
+    assert.match(await page.locator('.ct-demo-copy p').first().innerText(), /^Most of my research starts with images like this one\. /, 'the locked first CT sentence is unchanged')
+    assert.equal(await page.locator('.ct-credit a').getAttribute('href'), '/assets/ct-s0011/PROVENANCE.md')
+    assert.match(await slider.getAttribute('aria-valuetext'), new RegExp(`^Slice ${initialSlice + 2} of ${ctManifest.frames.length}, source z ${ctManifest.frames[initialSlice + 1].sourceSlice}, ${ctManifest.frames[initialSlice + 1].zMm.toFixed(1)} mm$`))
+    {
+      // Shepp–Logan sits between the real CT and Scout, and says plainly what it is.
+      const order = await page.evaluate(() => [...document.querySelectorAll('main section')].map(section => section.className.split(' ')[0] || section.id))
+      assert.deepEqual(order.slice(order.indexOf('ct-demo'), order.indexOf('ct-demo') + 3), ['ct-demo', 'phantom', 'home-scout'], 'phantom follows the CT viewer and precedes Scout')
+      assert.match(await page.locator('.phantom-note').innerText(), /Mathematical phantom\. Not patient data and not a clinical image\./)
+      assert.deepEqual(await page.getByRole('radiogroup', { name: 'Reconstruction filter' }).getByRole('radio').evaluateAll(inputs => inputs.map(input => input.value)), ['ramp', 'hann', 'shepp-logan'])
+    }
     assert.match(await page.locator('#home-scout').innerText(), /thousands of CT orders/)
     assert.equal(await page.locator('#home-scout a[href="/software#software-scout"] span').first().innerText(), 'More about Scout')
     assert.equal(await page.locator('#home-scout figure').count(), 3)
@@ -92,91 +113,172 @@ try {
     assert.match(await page.locator('.ct-demo-copy').innerText(), /not a model prediction/)
 
     if (width === 1440) {
-      const failedSrc = ctManifest.frames[0].src
+      const viewer = page.locator('.ct-viewer')
+      const canvas = page.locator('.ct-canvas')
+      const ready = () => page.locator('.ct-canvas[data-loading="false"]').waitFor()
+      const failedSrc = ctManifest.frames[0].hu
       await page.route(`**${failedSrc}`, route => route.abort())
       await slider.fill('0')
       await page.getByRole('alert').waitFor()
       assert.match(await page.getByRole('alert').innerText(), /could not load/)
       await page.unroute(`**${failedSrc}`)
       await page.getByRole('button', { name: 'Try again' }).click()
-      await page.locator('.ct-canvas[data-loading="false"] img').waitFor()
+      await ready()
 
-      for (const value of ['0', String(ctManifest.display.defaultIndex), String(ctManifest.frames.length - 1)]) {
-        await slider.fill(value)
-        await page.locator('.ct-canvas[data-loading="false"] img').waitFor()
-        const renderedPaths = await page.locator('.ct-contour path').evaluateAll(paths => paths.map(path => path.getAttribute('d')))
-        assert.deepEqual(renderedPaths, ctManifest.frames[Number(value)].contours.map(contour => contour.d), `reference paths match the published manifest at viewer slice ${value}`)
-        assert.equal(new URL(await page.locator('.ct-canvas img').getAttribute('src'), base).pathname, ctManifest.frames[Number(value)].src)
-        assert.equal(await page.locator('.ct-canvas').getAttribute('data-source-slice'), String(ctManifest.frames[Number(value)].sourceSlice))
+      // Every visible official mask on the plane is drawn exactly as published, and nothing else.
+      for (const value of [0, ctDisplay.defaultIndex, ctManifest.frames.length - 1]) {
+        await slider.fill(String(value))
+        await ready()
+        const labels = await frameLabels(value)
+        const expected = visibleStructures(defaultGroups.map(group => group.id)).filter(id => labels[id]).map(id => [id, labels[id]])
+        const rendered = await page.locator('.ct-image-stage > svg:not(.ct-crosshair) path').evaluateAll(paths => paths.map(path => [path.dataset.structure, path.getAttribute('d')]))
+        assert.deepEqual(rendered, expected, `official mask paths match the published frame at viewer slice ${value}`)
+        assert.equal(await canvas.getAttribute('data-source-slice'), String(ctManifest.frames[value].sourceSlice))
       }
-      await slider.fill(String(ctManifest.display.defaultIndex))
-      await page.locator('.ct-canvas[data-loading="false"] img').waitFor()
+      await slider.fill(String(ctDisplay.defaultIndex))
+      await ready()
 
-      // Window presets: a real radio group, also reachable on keys 1 to 3 while the viewer has focus.
-      const defaultFrame = ctManifest.frames[ctManifest.display.defaultIndex]
+      // Live windowing: canvas pixels are the stored HU through each preset's W/L.
+      const hu = await frameHu(ctDisplay.defaultIndex)
+      const probeVoxel = [75, 110]
+      const storedHu = hu[probeVoxel[1] * ctDisplay.crop.w + probeVoxel[0]]
+      const pixelAt = ([x, y]) => page.locator('.ct-image-stage canvas').evaluate((element, [px, py]) => element.getContext('2d').getImageData(px, py, 1, 1).data[0], [x, y])
       const presets = page.getByRole('radiogroup', { name: 'Window preset' })
-      assert.deepEqual(await presets.getByRole('radio').evaluateAll(inputs => inputs.map(input => input.value)), ctManifest.display.presets.map(preset => preset.id))
-      await slider.focus()
-      await page.keyboard.press('3')
-      await page.locator('.ct-canvas[data-preset="bone"][data-loading="false"]').waitFor()
-      assert.equal(new URL(await page.locator('.ct-canvas img').getAttribute('src'), base).pathname, defaultFrame.sources.bone)
-      assert.match(await page.locator('.ct-mark-window').innerText(), /W 1800 · L 400/)
-      await presets.getByRole('radio', { name: 'Narrow' }).click()
-      await page.locator('.ct-canvas[data-preset="narrow"][data-loading="false"]').waitFor()
-      await slider.focus()
-      await slider.press('PageDown')
-      assert.equal(Number(await slider.inputValue()), ctManifest.display.defaultIndex - 5, 'PageDown steps five slices')
-      await slider.press('End')
-      assert.equal(Number(await slider.inputValue()), ctManifest.frames.length - 1)
-      await slider.fill(String(ctManifest.display.defaultIndex))
+      assert.deepEqual(await presets.getByRole('radio').evaluateAll(inputs => inputs.map(input => input.value)), ['soft', 'lung', 'bone', 'liver'])
+      await viewer.focus()
+      for (const [key, preset] of ctDisplay.presets.entries()) {
+        await page.keyboard.press(String(key + 1))
+        await page.locator(`.ct-canvas[data-preset="${preset.id}"][data-window="${preset.windowWidthHu}/${preset.windowLevelHu}"]`).waitFor()
+        assert.equal(await page.locator('.ct-mark-window').innerText(), `W ${preset.windowWidthHu} · L ${preset.windowLevelHu}`)
+        for (const voxel of [probeVoxel, [10, 100], [155, 180]]) {
+          assert.equal(await pixelAt(voxel), windowed(hu[voxel[1] * ctDisplay.crop.w + voxel[0]], preset.windowWidthHu, preset.windowLevelHu), `${preset.id} pixel at ${voxel} is the windowed stored HU`)
+        }
+      }
+      await page.getByRole('slider', { name: 'Width' }).fill('600')
+      await page.getByRole('slider', { name: 'Level' }).fill('100')
+      await page.locator('.ct-canvas[data-preset="custom"][data-window="600/100"]').waitFor()
+      assert.equal(await presets.getByRole('radio', { checked: true }).count(), 0, 'custom W/L leaves no preset selected')
+      assert.equal(await pixelAt(probeVoxel), windowed(storedHu, 600, 100))
+      await viewer.focus()
       await page.keyboard.press('1')
-      await page.locator('.ct-canvas[data-preset="soft"][data-loading="false"]').waitFor()
-      assert.match(await page.locator('.ct-readout').innerText(), new RegExp(`Slice ${ctManifest.display.defaultIndex + 1} / ${ctManifest.frames.length} · z ${defaultFrame.zMm.toFixed(1)} mm`))
+      await page.locator('.ct-canvas[data-preset="soft"]').waitFor()
 
-      // Keys 1 to 3 work once the image is clicked, and never while focus is outside the viewer.
-      await page.locator('.ct-image-stage').click({ position: { x: 40, y: 40 } })
-      assert.equal(await page.locator('.ct-viewer').evaluate(element => element === document.activeElement), true, 'clicking the image focuses the viewer region')
-      assert.notEqual(await page.locator('.ct-viewer').evaluate(element => getComputedStyle(element).outlineStyle), 'none', 'the focused viewer shows a focus ring')
-      await page.keyboard.press('2')
-      await page.locator('.ct-canvas[data-preset="narrow"][data-loading="false"]').waitFor()
+      // Classic drag-to-window on the image.
+      await page.evaluate(async () => { let last = -1; while (last !== scrollY) { last = scrollY; await new Promise(resolve => setTimeout(resolve, 120)) } })
+      let stage = await page.locator('.ct-image-stage').boundingBox()
+      await page.mouse.move(stage.x + stage.width / 2, stage.y + stage.height / 2)
+      await page.mouse.down()
+      await page.mouse.move(stage.x + stage.width / 2 + 50, stage.y + stage.height / 2 + 20, { steps: 5 })
+      await page.mouse.up()
+      assert.equal(await canvas.getAttribute('data-window'), '600/80', 'dragging right widens, dragging down raises the level')
+      assert.equal(await viewer.evaluate(element => element === document.activeElement), true, 'pressing on the image focuses the viewer region')
+      assert.notEqual(await viewer.evaluate(element => getComputedStyle(element).outlineStyle), 'none', 'the focused viewer shows a focus ring')
+      await page.keyboard.press('4')
+      await page.locator('.ct-canvas[data-preset="liver"]').waitFor()
+
+      // Keys 1 to 4 never act while focus is outside the viewer.
       await page.locator('.ct-demo-copy .ct-eyebrow').click()
-      assert.equal(await page.locator('.ct-viewer').evaluate(element => element.contains(document.activeElement)), false, 'focus left the viewer')
-      await page.keyboard.press('3')
+      await page.keyboard.press('2')
       await page.locator('.hero a.button').first().focus()
       await page.keyboard.press('3')
-      await page.waitForTimeout(250)
-      assert.equal(await page.locator('.ct-canvas').getAttribute('data-preset'), 'narrow', 'keys outside the viewer do not change the preset')
-      await page.locator('.ct-viewer').focus()
+      await page.waitForTimeout(150)
+      assert.equal(await canvas.getAttribute('data-preset'), 'liver', 'keys outside the viewer do not change the preset')
+      await viewer.focus()
       await page.keyboard.press('Tab')
-      assert.equal(await page.getByRole('radio', { name: 'Narrow' }).evaluate(element => element === document.activeElement), true, 'Tab moves on from the viewer region to its first control')
+      assert.equal(await page.getByRole('radio', { name: 'Liver' }).evaluate(element => element === document.activeElement), true, 'Tab moves from the viewer region to the checked preset')
       await page.keyboard.press('Shift+Tab')
-      assert.equal(await page.locator('.ct-viewer').evaluate(element => element === document.activeElement), true, 'the viewer region is reachable by Tab')
+      assert.equal(await viewer.evaluate(element => element === document.activeElement), true, 'the viewer region is reachable by Tab')
       await page.keyboard.press('1')
-      await page.locator('.ct-canvas[data-preset="soft"][data-loading="false"]').waitFor()
 
-      // HU readout: the stored voxel value, fetched on the first pointer move.
-      // Focus moves scroll the page smoothly; measure the image only once it is still.
+      // Slice keys on the viewer region and on the native range.
+      await page.keyboard.press('ArrowRight')
+      assert.equal(Number(await slider.inputValue()), ctDisplay.defaultIndex + 1, 'arrow keys on the viewer move one slice')
+      await page.keyboard.press('PageDown')
+      assert.equal(Number(await slider.inputValue()), ctDisplay.defaultIndex - 4, 'PageDown on the viewer jumps five slices')
+      await page.keyboard.press('Home')
+      assert.equal(Number(await slider.inputValue()), 0)
+      await page.keyboard.press('End')
+      assert.equal(Number(await slider.inputValue()), ctManifest.frames.length - 1)
+      await slider.fill(String(ctDisplay.defaultIndex))
+      await slider.focus()
+      await slider.press('PageDown')
+      assert.equal(Number(await slider.inputValue()), ctDisplay.defaultIndex - 5, 'PageDown on the slider steps five slices')
+      await slider.press('PageUp')
+      await ready()
+      assert.equal(await page.locator('.ct-readout').innerText(), `Slice ${ctDisplay.defaultIndex + 1} / ${ctManifest.frames.length} · source z ${ctManifest.frames[ctDisplay.defaultIndex].sourceSlice} · ${ctManifest.frames[ctDisplay.defaultIndex].zMm.toFixed(1)} mm`)
+
+      // Scale bar: 50 mm at 1.5 mm per voxel across the 311-voxel crop.
       await page.evaluate(async () => { let last = -1; while (last !== scrollY) { last = scrollY; await new Promise(resolve => setTimeout(resolve, 120)) } })
-      const stage = await page.locator('.ct-image-stage').boundingBox()
-      const crop = ctManifest.display.crop
-      await page.mouse.move(stage.x + (388.5 / crop.w) * stage.width, stage.y + ((296.5 - crop.y0) / crop.h) * stage.height)
+      stage = await page.locator('.ct-image-stage').boundingBox()
+      const scale = await page.locator('.ct-scale').boundingBox()
+      assert.ok(Math.abs(scale.width - (50 / ctDisplay.pixelSpacingMm / ctDisplay.crop.w) * stage.width) < 1.5, 'scale bar is 5 cm')
+      assert.deepEqual(await page.locator('.ct-orientation').allInnerTexts(), ['R', 'L'])
+
+      // HU readout names the official mask under the cursor, only while that mask is shown.
+      const hoverVoxel = async ([x, y]) => page.mouse.move(stage.x + ((x + 0.5) / ctDisplay.crop.w) * stage.width, stage.y + ((y + 0.5) / ctDisplay.crop.h) * stage.height)
+      await hoverVoxel(probeVoxel)
       await page.locator('.ct-hu').waitFor()
-      assert.equal(await page.locator('.ct-hu').innerText(), '122 HU · spleen', 'readout is the source voxel inside the reference label')
-      await page.mouse.move(stage.x + (10.5 / crop.w) * stage.width, stage.y + stage.height / 2)
+      assert.equal(await page.locator('.ct-hu').innerText(), `${storedHu} HU · Liver`, 'readout is the stored voxel and its official label')
+      const liver = page.getByRole('checkbox', { name: 'Liver' })
+      assert.equal(await liver.isChecked(), true)
+      assert.deepEqual(await page.locator('.ct-organs > .ct-organ-list input:checked').evaluateAll(inputs => inputs.length), defaultGroups.length, 'default organ groups are on')
+      await liver.uncheck()
+      assert.equal(await page.locator('path[data-structure="liver"]').count(), 0, 'turning Liver off removes its outline')
+      await hoverVoxel([probeVoxel[0] + 1, probeVoxel[1]])
+      await hoverVoxel(probeVoxel)
+      await page.waitForFunction(text => document.querySelector('.ct-hu')?.textContent === text, `${storedHu} HU`)
+      await liver.check()
+      assert.equal(await page.locator('path[data-structure="liver"]').count(), 1)
+      await page.getByRole('slider', { name: 'Outline opacity' }).fill('40')
+      assert.equal(await page.locator('.ct-image-stage > svg:not(.ct-crosshair)').evaluate(element => element.style.opacity), '0.4')
+      await hoverVoxel([2, 100])
       await page.waitForFunction(() => /^-\d+ HU$/.test(document.querySelector('.ct-hu')?.textContent ?? ''))
       await page.keyboard.press('Escape')
       assert.equal(await page.locator('.ct-hu').count(), 0, 'Escape hides the readout')
       await page.mouse.move(0, 0)
-    }
 
-    const contour = page.getByRole('switch', { name: 'Show contour' })
-    assert.equal(await contour.isChecked(), true)
-    await contour.focus()
-    await contour.press('Space')
-    assert.equal(await contour.isChecked(), false)
-    assert.equal(await page.locator('.ct-contour').count(), 0, 'contour control changes the rendered overlay')
-    await page.locator('.contour-control').click({ position: { x: 62, y: 22 } })
-    assert.equal(await contour.isChecked(), true, 'pointer interaction restores the contour')
+      // Remaining nonempty structures sit behind "More structures"; empty masks are never offered.
+      const more = page.locator('.ct-more')
+      assert.equal(await more.locator('summary').innerText(), `More structures (${ctManifest.groups.length - defaultGroups.length})`)
+      assert.equal(await page.getByRole('checkbox', { name: 'Ribs' }).isVisible(), false)
+      await more.locator('summary').click()
+      await page.getByRole('checkbox', { name: 'Ribs' }).check()
+      const labels = await frameLabels(ctDisplay.defaultIndex)
+      const ribs = ctManifest.groups.find(group => group.id === 'ribs').structures.filter(id => labels[id])
+      assert.ok(ribs.length > 0)
+      assert.equal(await page.locator('path[data-structure^="rib_"]').count(), ribs.length, 'ribs outlines appear')
+      assert.equal(await page.getByRole('checkbox', { name: /brain/i }).count(), 0, 'empty masks are hidden')
+      assert.deepEqual(ctManifest.groups.flatMap(group => group.structures).length, 108, 'every nonempty official mask is offered')
+      await page.getByRole('checkbox', { name: 'Ribs' }).uncheck()
+      await page.getByRole('slider', { name: 'Outline opacity' }).fill('85')
+
+      // Shepp–Logan: a real reconstruction, recomputed for every control.
+      const phantom = page.locator('section.phantom')
+      await phantom.scrollIntoViewIfNeeded()
+      await page.locator('section.phantom[data-ready="true"]').waitFor()
+      const rmse = async () => Number(await phantom.locator('.phantom-rmse').innerText())
+      const rampError = await rmse()
+      assert.ok(rampError > 0.02 && rampError < 0.1, `ramp FBP at 180 views is close to the phantom (RMSE ${rampError})`)
+      for (const name of ['Hann', 'Shepp–Logan']) {
+        await phantom.getByRole('radio', { name }).check()
+        await page.locator(`section.phantom[data-filter="${name === 'Hann' ? 'hann' : 'shepp-logan'}"]`).waitFor()
+        assert.notEqual(await rmse(), rampError, `${name} filter changes the reconstruction`)
+      }
+      await phantom.getByRole('radio', { name: 'Ramp' }).check()
+      await phantom.getByRole('slider', { name: 'Projections' }).fill('12')
+      await page.locator('section.phantom[data-projections="12"]').waitFor()
+      assert.ok(await rmse() > rampError * 1.5, 'few projections streak')
+      assert.equal(await phantom.locator('.phantom-well-sinogram canvas').getAttribute('height'), '12', 'one sinogram row per projection')
+      await phantom.getByRole('slider', { name: 'Projections' }).fill('180')
+      await phantom.getByRole('slider', { name: 'Angle range' }).fill('90')
+      await page.locator('section.phantom[data-angle-range="90"]').waitFor()
+      assert.ok(await rmse() > rampError * 1.5, 'limited angle range degrades the reconstruction')
+      await phantom.getByRole('slider', { name: 'Angle range' }).fill('180')
+      await phantom.getByRole('radio', { name: 'Original 1974' }).check()
+      await page.locator('section.phantom[data-amplitudes="original"]').waitFor()
+      assert.match(await phantom.locator('figcaption').first().innerText(), /display 1\.00–1\.04/)
+      await phantom.getByRole('radio', { name: 'Modified' }).check()
+    }
 
     const box = await slider.boundingBox()
     assert.ok(box && box.width > 90, 'range control has a usable pointer target')
@@ -192,13 +294,13 @@ try {
   await noJsPage.goto(base)
   assert.match(await noJsPage.locator('.hero h1').innerText(), /I’m Udi\.\s*I build research tools\./)
   assert.equal(await noJsPage.locator('#featured-work .home-reveal').first().evaluate(element => getComputedStyle(element).opacity), '1', 'no-JS homepage content remains visible')
-  assert.equal(await noJsPage.locator('.ct-viewer img').getAttribute('src'), ctManifest.frames[ctManifest.display.defaultIndex].src, 'no-JS output includes the default real CT image')
-  assert.ok(await noJsPage.locator('.ct-contour path').count(), 'no-JS output includes the matched reference contour')
-  assert.equal(await noJsPage.locator('.ct-hu').innerText(), '122 HU · spleen', 'the default readout marks a spleen voxel before any hover')
+  assert.equal(await noJsPage.locator('.ct-viewer img.ct-preview').getAttribute('src'), ctDisplay.preview, 'no-JS output includes the default real CT plane')
+  assert.ok(await noJsPage.locator('.ct-image-stage path[data-structure="liver"]').count(), 'no-JS output includes the official liver outline')
+  assert.equal(await noJsPage.locator('.ct-hu').innerText(), '71 HU · Liver', 'the default readout marks a liver voxel before any hover')
   assert.equal(await noJsPage.locator('.ct-viewer').getAttribute('tabindex'), '0')
   await noJsContext.close()
 
-  console.log('PASS homepage: hero focus flow, exact real CT/reference-mask frames, loading failure/retry, keyboard/pointer controls, no-JS/reduced-motion behavior, source-backed projects, preserved motorsport, dated desk strip, and 1440/1024/768/390/320 responsive layouts.')
+  console.log('PASS homepage: hero focus flow, real HU windowing and official TotalSegmentator masks, Shepp–Logan FBP controls, loading failure/retry, keyboard/pointer controls, no-JS/reduced-motion behavior, source-backed projects, preserved motorsport, dated desk strip, and 1440/1024/768/390/320 responsive layouts.')
 } finally {
   await browser.close()
   server.close()

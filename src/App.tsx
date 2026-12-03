@@ -29,6 +29,7 @@ import { awardRecords } from './identityContent'
 import { IdentityMark } from './identityMarks'
 import PublishedFigure from './PublishedFigure'
 import RealCtViewer from './RealCtViewer'
+import SheppLoganPhantom from './SheppLoganPhantom'
 import HomeSoftware from './HomeSoftware'
 import HomeScout from './HomeScout'
 import OnMyDesk from './OnMyDesk'
@@ -677,7 +678,7 @@ function AppContent() {
         tabIndex={-1}
         data-portfolio-items={portfolioItemCount}
       >
-        {isHome ? <><Hero /><RealCtViewer /><HomeScout /><HomeSoftware /><CuratedResearch /><CuratedMotorsport /><OnMyDesk /><PageFooter /></> : <><DetailPages path={path} /><PageFooter /></>}
+        {isHome ? <><Hero /><RealCtViewer /><SheppLoganPhantom /><HomeScout /><HomeSoftware /><CuratedResearch /><CuratedMotorsport /><OnMyDesk /><PageFooter /></> : <><DetailPages path={path} /><PageFooter /></>}
       </main>
     </>
   )
