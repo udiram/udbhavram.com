@@ -1,0 +1,5426 @@
+{
+ "schemaVersion": 3,
+ "dataset": "TotalSegmentator dataset, small subset v2.0.1",
+ "subject": "s0011",
+ "source": {
+  "record": "https://zenodo.org/records/10047263",
+  "doi": "https://doi.org/10.5281/zenodo.10047263",
+  "archive": "https://zenodo.org/api/records/10047263/files/Totalsegmentator_dataset_small_v201.zip/content",
+  "archiveBytes": 3244617817,
+  "archiveMd5": "6b5524af4b15e6ba06ef2d700c0c73e0",
+  "accessed": "2026-12-03",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "ctSha256": "9e958d65f02971d517105c3b32de6521b60439ac15df532835722ba8fb9ef47c",
+  "segmentationsSha256": "52681a8b5810cb8e9075922125ed25669e4360cd7e5bf447e14f5c1c54f5581c",
+  "zipMembers": [
+   {
+    "name": "s0011/ct.nii.gz",
+    "crc32": 4182154040,
+    "comp": 46738278,
+    "uncomp": 46727791,
+    "localOffset": 103599834
+   },
+   {
+    "name": "s0011/segmentations/spleen.nii.gz",
+    "crc32": 136925429,
+    "comp": 14862,
+    "uncomp": 193485,
+    "localOffset": 150338157
+   },
+   {
+    "name": "s0011/segmentations/kidney_right.nii.gz",
+    "crc32": 1085717863,
+    "comp": 14940,
+    "uncomp": 193618,
+    "localOffset": 150353082
+   },
+   {
+    "name": "s0011/segmentations/kidney_left.nii.gz",
+    "crc32": 888644191,
+    "comp": 14972,
+    "uncomp": 193359,
+    "localOffset": 150368091
+   },
+   {
+    "name": "s0011/segmentations/gallbladder.nii.gz",
+    "crc32": 2082396949,
+    "comp": 4304,
+    "uncomp": 184594,
+    "localOffset": 150383131
+   },
+   {
+    "name": "s0011/segmentations/liver.nii.gz",
+    "crc32": 3670836782,
+    "comp": 85773,
+    "uncomp": 254303,
+    "localOffset": 150387503
+   },
+   {
+    "name": "s0011/segmentations/stomach.nii.gz",
+    "crc32": 610943451,
+    "comp": 24153,
+    "uncomp": 201295,
+    "localOffset": 150473338
+   },
+   {
+    "name": "s0011/segmentations/pancreas.nii.gz",
+    "crc32": 2544455522,
+    "comp": 12088,
+    "uncomp": 191036,
+    "localOffset": 150497555
+   },
+   {
+    "name": "s0011/segmentations/adrenal_gland_right.nii.gz",
+    "crc32": 1517277480,
+    "comp": 2289,
+    "uncomp": 182993,
+    "localOffset": 150509708
+   },
+   {
+    "name": "s0011/segmentations/adrenal_gland_left.nii.gz",
+    "crc32": 1520182899,
+    "comp": 2471,
+    "uncomp": 183106,
+    "localOffset": 150512073
+   },
+   {
+    "name": "s0011/segmentations/lung_upper_lobe_left.nii.gz",
+    "crc32": 3775391001,
+    "comp": 62125,
+    "uncomp": 231502,
+    "localOffset": 150514619
+   },
+   {
+    "name": "s0011/segmentations/lung_lower_lobe_left.nii.gz",
+    "crc32": 3286993171,
+    "comp": 74514,
+    "uncomp": 243376,
+    "localOffset": 150576821
+   },
+   {
+    "name": "s0011/segmentations/lung_upper_lobe_right.nii.gz",
+    "crc32": 1904259166,
+    "comp": 40523,
+    "uncomp": 213233,
+    "localOffset": 150651412
+   },
+   {
+    "name": "s0011/segmentations/lung_middle_lobe_right.nii.gz",
+    "crc32": 651570066,
+    "comp": 22775,
+    "uncomp": 199689,
+    "localOffset": 150692013
+   },
+   {
+    "name": "s0011/segmentations/lung_lower_lobe_right.nii.gz",
+    "crc32": 798420797,
+    "comp": 75858,
+    "uncomp": 244252,
+    "localOffset": 150714867
+   },
+   {
+    "name": "s0011/segmentations/esophagus.nii.gz",
+    "crc32": 1708637365,
+    "comp": 9703,
+    "uncomp": 188190,
+    "localOffset": 150790803
+   },
+   {
+    "name": "s0011/segmentations/trachea.nii.gz",
+    "crc32": 3599939317,
+    "comp": 7407,
+    "uncomp": 186923,
+    "localOffset": 150800572
+   },
+   {
+    "name": "s0011/segmentations/thyroid_gland.nii.gz",
+    "crc32": 1619265646,
+    "comp": 1621,
+    "uncomp": 41770,
+    "localOffset": 150808043
+   },
+   {
+    "name": "s0011/segmentations/small_bowel.nii.gz",
+    "crc32": 966835874,
+    "comp": 95602,
+    "uncomp": 265992,
+    "localOffset": 150809734
+   },
+   {
+    "name": "s0011/segmentations/duodenum.nii.gz",
+    "crc32": 2142719810,
+    "comp": 8119,
+    "uncomp": 187482,
+    "localOffset": 150905404
+   },
+   {
+    "name": "s0011/segmentations/colon.nii.gz",
+    "crc32": 3241493476,
+    "comp": 72590,
+    "uncomp": 240454,
+    "localOffset": 150913588
+   },
+   {
+    "name": "s0011/segmentations/urinary_bladder.nii.gz",
+    "crc32": 1034213819,
+    "comp": 11762,
+    "uncomp": 190904,
+    "localOffset": 150986240
+   },
+   {
+    "name": "s0011/segmentations/prostate.nii.gz",
+    "crc32": 157947688,
+    "comp": 1654,
+    "uncomp": 41810,
+    "localOffset": 150998074
+   },
+   {
+    "name": "s0011/segmentations/kidney_cyst_left.nii.gz",
+    "crc32": 524675992,
+    "comp": 740,
+    "uncomp": 182026,
+    "localOffset": 150999793
+   },
+   {
+    "name": "s0011/segmentations/kidney_cyst_right.nii.gz",
+    "crc32": 524675992,
+    "comp": 740,
+    "uncomp": 182026,
+    "localOffset": 151000606
+   },
+   {
+    "name": "s0011/segmentations/sacrum.nii.gz",
+    "crc32": 443680199,
+    "comp": 24025,
+    "uncomp": 201252,
+    "localOffset": 151001420
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_S1.nii.gz",
+    "crc32": 3864064653,
+    "comp": 1517,
+    "uncomp": 41754,
+    "localOffset": 151025508
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_L5.nii.gz",
+    "crc32": 780125479,
+    "comp": 3406,
+    "uncomp": 43597,
+    "localOffset": 151027094
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_L4.nii.gz",
+    "crc32": 1498488093,
+    "comp": 3912,
+    "uncomp": 44226,
+    "localOffset": 151030569
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_L3.nii.gz",
+    "crc32": 3408004684,
+    "comp": 4143,
+    "uncomp": 44483,
+    "localOffset": 151034550
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_L2.nii.gz",
+    "crc32": 3840820263,
+    "comp": 3879,
+    "uncomp": 44235,
+    "localOffset": 151038762
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_L1.nii.gz",
+    "crc32": 1934904862,
+    "comp": 3441,
+    "uncomp": 43756,
+    "localOffset": 151042710
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T12.nii.gz",
+    "crc32": 2442530191,
+    "comp": 3157,
+    "uncomp": 43498,
+    "localOffset": 151046220
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T11.nii.gz",
+    "crc32": 3897075949,
+    "comp": 2772,
+    "uncomp": 42970,
+    "localOffset": 151049447
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T10.nii.gz",
+    "crc32": 3228207189,
+    "comp": 2903,
+    "uncomp": 43161,
+    "localOffset": 151052289
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T9.nii.gz",
+    "crc32": 3499248575,
+    "comp": 2884,
+    "uncomp": 43045,
+    "localOffset": 151055262
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T8.nii.gz",
+    "crc32": 2477318532,
+    "comp": 2901,
+    "uncomp": 43058,
+    "localOffset": 151058215
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T7.nii.gz",
+    "crc32": 2651531625,
+    "comp": 2770,
+    "uncomp": 42906,
+    "localOffset": 151061185
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T6.nii.gz",
+    "crc32": 2876015463,
+    "comp": 3180,
+    "uncomp": 43213,
+    "localOffset": 151064024
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T5.nii.gz",
+    "crc32": 3104459392,
+    "comp": 8129,
+    "uncomp": 187542,
+    "localOffset": 151067273
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T4.nii.gz",
+    "crc32": 482171012,
+    "comp": 7725,
+    "uncomp": 187193,
+    "localOffset": 151075471
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T3.nii.gz",
+    "crc32": 1375810541,
+    "comp": 5782,
+    "uncomp": 185711,
+    "localOffset": 151083265
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T2.nii.gz",
+    "crc32": 747376193,
+    "comp": 5636,
+    "uncomp": 185619,
+    "localOffset": 151089116
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_T1.nii.gz",
+    "crc32": 2143839354,
+    "comp": 3605,
+    "uncomp": 184080,
+    "localOffset": 151094821
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_C7.nii.gz",
+    "crc32": 3581464679,
+    "comp": 790,
+    "uncomp": 182057,
+    "localOffset": 151098495
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_C6.nii.gz",
+    "crc32": 546027593,
+    "comp": 761,
+    "uncomp": 182043,
+    "localOffset": 151099354
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_C5.nii.gz",
+    "crc32": 2008446072,
+    "comp": 763,
+    "uncomp": 182043,
+    "localOffset": 151100184
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_C4.nii.gz",
+    "crc32": 1914187958,
+    "comp": 762,
+    "uncomp": 182043,
+    "localOffset": 151101016
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_C3.nii.gz",
+    "crc32": 1985670365,
+    "comp": 331,
+    "uncomp": 40630,
+    "localOffset": 151101847
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_C2.nii.gz",
+    "crc32": 3999815436,
+    "comp": 763,
+    "uncomp": 182043,
+    "localOffset": 151102247
+   },
+   {
+    "name": "s0011/segmentations/vertebrae_C1.nii.gz",
+    "crc32": 1628399424,
+    "comp": 761,
+    "uncomp": 182043,
+    "localOffset": 151103079
+   },
+   {
+    "name": "s0011/segmentations/heart.nii.gz",
+    "crc32": 3453755761,
+    "comp": 33097,
+    "uncomp": 208068,
+    "localOffset": 151103909
+   },
+   {
+    "name": "s0011/segmentations/aorta.nii.gz",
+    "crc32": 1352876812,
+    "comp": 25105,
+    "uncomp": 201529,
+    "localOffset": 151137068
+   },
+   {
+    "name": "s0011/segmentations/pulmonary_vein.nii.gz",
+    "crc32": 2986013459,
+    "comp": 2499,
+    "uncomp": 42509,
+    "localOffset": 151162235
+   },
+   {
+    "name": "s0011/segmentations/brachiocephalic_trunk.nii.gz",
+    "crc32": 1032811463,
+    "comp": 998,
+    "uncomp": 41167,
+    "localOffset": 151164805
+   },
+   {
+    "name": "s0011/segmentations/subclavian_artery_right.nii.gz",
+    "crc32": 988413971,
+    "comp": 1046,
+    "uncomp": 41205,
+    "localOffset": 151165881
+   },
+   {
+    "name": "s0011/segmentations/subclavian_artery_left.nii.gz",
+    "crc32": 3600981721,
+    "comp": 1418,
+    "uncomp": 41511,
+    "localOffset": 151167007
+   },
+   {
+    "name": "s0011/segmentations/common_carotid_artery_right.nii.gz",
+    "crc32": 1750936109,
+    "comp": 684,
+    "uncomp": 40915,
+    "localOffset": 151168504
+   },
+   {
+    "name": "s0011/segmentations/common_carotid_artery_left.nii.gz",
+    "crc32": 3323104194,
+    "comp": 1068,
+    "uncomp": 41273,
+    "localOffset": 151169272
+   },
+   {
+    "name": "s0011/segmentations/brachiocephalic_vein_left.nii.gz",
+    "crc32": 4034369117,
+    "comp": 1699,
+    "uncomp": 41777,
+    "localOffset": 151170423
+   },
+   {
+    "name": "s0011/segmentations/brachiocephalic_vein_right.nii.gz",
+    "crc32": 1823671481,
+    "comp": 990,
+    "uncomp": 41169,
+    "localOffset": 151172204
+   },
+   {
+    "name": "s0011/segmentations/atrial_appendage_left.nii.gz",
+    "crc32": 1157744392,
+    "comp": 1000,
+    "uncomp": 41165,
+    "localOffset": 151173277
+   },
+   {
+    "name": "s0011/segmentations/superior_vena_cava.nii.gz",
+    "crc32": 2756444606,
+    "comp": 1676,
+    "uncomp": 41974,
+    "localOffset": 151174355
+   },
+   {
+    "name": "s0011/segmentations/inferior_vena_cava.nii.gz",
+    "crc32": 4150110797,
+    "comp": 4799,
+    "uncomp": 45838,
+    "localOffset": 151176106
+   },
+   {
+    "name": "s0011/segmentations/portal_vein_and_splenic_vein.nii.gz",
+    "crc32": 503237404,
+    "comp": 5654,
+    "uncomp": 185739,
+    "localOffset": 151180980
+   },
+   {
+    "name": "s0011/segmentations/iliac_artery_left.nii.gz",
+    "crc32": 2480155205,
+    "comp": 5504,
+    "uncomp": 185073,
+    "localOffset": 151186719
+   },
+   {
+    "name": "s0011/segmentations/iliac_artery_right.nii.gz",
+    "crc32": 3512037450,
+    "comp": 5125,
+    "uncomp": 184970,
+    "localOffset": 151192297
+   },
+   {
+    "name": "s0011/segmentations/iliac_vena_left.nii.gz",
+    "crc32": 3314288473,
+    "comp": 7998,
+    "uncomp": 187055,
+    "localOffset": 151197497
+   },
+   {
+    "name": "s0011/segmentations/iliac_vena_right.nii.gz",
+    "crc32": 2518468303,
+    "comp": 7409,
+    "uncomp": 186822,
+    "localOffset": 151205567
+   },
+   {
+    "name": "s0011/segmentations/humerus_left.nii.gz",
+    "crc32": 1301014726,
+    "comp": 7212,
+    "uncomp": 186746,
+    "localOffset": 151213049
+   },
+   {
+    "name": "s0011/segmentations/humerus_right.nii.gz",
+    "crc32": 2803938058,
+    "comp": 5601,
+    "uncomp": 185754,
+    "localOffset": 151220330
+   },
+   {
+    "name": "s0011/segmentations/scapula_left.nii.gz",
+    "crc32": 1982972466,
+    "comp": 24591,
+    "uncomp": 200310,
+    "localOffset": 151226001
+   },
+   {
+    "name": "s0011/segmentations/scapula_right.nii.gz",
+    "crc32": 350643572,
+    "comp": 24348,
+    "uncomp": 200367,
+    "localOffset": 151250661
+   },
+   {
+    "name": "s0011/segmentations/clavicula_left.nii.gz",
+    "crc32": 1166814664,
+    "comp": 6813,
+    "uncomp": 186360,
+    "localOffset": 151275079
+   },
+   {
+    "name": "s0011/segmentations/clavicula_right.nii.gz",
+    "crc32": 236636040,
+    "comp": 6520,
+    "uncomp": 186184,
+    "localOffset": 151281963
+   },
+   {
+    "name": "s0011/segmentations/femur_left.nii.gz",
+    "crc32": 632468631,
+    "comp": 13301,
+    "uncomp": 192021,
+    "localOffset": 151288555
+   },
+   {
+    "name": "s0011/segmentations/femur_right.nii.gz",
+    "crc32": 1229580580,
+    "comp": 13885,
+    "uncomp": 192719,
+    "localOffset": 151301923
+   },
+   {
+    "name": "s0011/segmentations/hip_left.nii.gz",
+    "crc32": 316610489,
+    "comp": 43346,
+    "uncomp": 215507,
+    "localOffset": 151315876
+   },
+   {
+    "name": "s0011/segmentations/hip_right.nii.gz",
+    "crc32": 3250571293,
+    "comp": 43584,
+    "uncomp": 215604,
+    "localOffset": 151359287
+   },
+   {
+    "name": "s0011/segmentations/spinal_cord.nii.gz",
+    "crc32": 699067174,
+    "comp": 6298,
+    "uncomp": 47554,
+    "localOffset": 151402937
+   },
+   {
+    "name": "s0011/segmentations/gluteus_maximus_left.nii.gz",
+    "crc32": 2265751626,
+    "comp": 38415,
+    "uncomp": 211725,
+    "localOffset": 151409303
+   },
+   {
+    "name": "s0011/segmentations/gluteus_maximus_right.nii.gz",
+    "crc32": 2604459466,
+    "comp": 38802,
+    "uncomp": 211964,
+    "localOffset": 151447795
+   },
+   {
+    "name": "s0011/segmentations/gluteus_medius_left.nii.gz",
+    "crc32": 26847216,
+    "comp": 28112,
+    "uncomp": 203164,
+    "localOffset": 151486675
+   },
+   {
+    "name": "s0011/segmentations/gluteus_medius_right.nii.gz",
+    "crc32": 1779344862,
+    "comp": 24964,
+    "uncomp": 200926,
+    "localOffset": 151514863
+   },
+   {
+    "name": "s0011/segmentations/gluteus_minimus_left.nii.gz",
+    "crc32": 2235669907,
+    "comp": 12491,
+    "uncomp": 191405,
+    "localOffset": 151539904
+   },
+   {
+    "name": "s0011/segmentations/gluteus_minimus_right.nii.gz",
+    "crc32": 2275321775,
+    "comp": 12491,
+    "uncomp": 191220,
+    "localOffset": 151552472
+   },
+   {
+    "name": "s0011/segmentations/autochthon_left.nii.gz",
+    "crc32": 2618402729,
+    "comp": 50029,
+    "uncomp": 220514,
+    "localOffset": 151565041
+   },
+   {
+    "name": "s0011/segmentations/autochthon_right.nii.gz",
+    "crc32": 1887723376,
+    "comp": 52856,
+    "uncomp": 222857,
+    "localOffset": 151615142
+   },
+   {
+    "name": "s0011/segmentations/iliopsoas_left.nii.gz",
+    "crc32": 3723304012,
+    "comp": 39381,
+    "uncomp": 212045,
+    "localOffset": 151668071
+   },
+   {
+    "name": "s0011/segmentations/iliopsoas_right.nii.gz",
+    "crc32": 1633261505,
+    "comp": 37592,
+    "uncomp": 210735,
+    "localOffset": 151707523
+   },
+   {
+    "name": "s0011/segmentations/brain.nii.gz",
+    "crc32": 524675992,
+    "comp": 740,
+    "uncomp": 182026,
+    "localOffset": 151745187
+   },
+   {
+    "name": "s0011/segmentations/skull.nii.gz",
+    "crc32": 499785568,
+    "comp": 427,
+    "uncomp": 40690,
+    "localOffset": 151745989
+   },
+   {
+    "name": "s0011/segmentations/rib_left_1.nii.gz",
+    "crc32": 16527081,
+    "comp": 4361,
+    "uncomp": 184367,
+    "localOffset": 151746478
+   },
+   {
+    "name": "s0011/segmentations/rib_left_2.nii.gz",
+    "crc32": 1524751870,
+    "comp": 5006,
+    "uncomp": 184809,
+    "localOffset": 151750906
+   },
+   {
+    "name": "s0011/segmentations/rib_left_3.nii.gz",
+    "crc32": 3610103681,
+    "comp": 5889,
+    "uncomp": 185411,
+    "localOffset": 151755979
+   },
+   {
+    "name": "s0011/segmentations/rib_left_4.nii.gz",
+    "crc32": 2863414266,
+    "comp": 7314,
+    "uncomp": 186606,
+    "localOffset": 151761935
+   },
+   {
+    "name": "s0011/segmentations/rib_left_5.nii.gz",
+    "crc32": 3110403910,
+    "comp": 7595,
+    "uncomp": 186798,
+    "localOffset": 151769316
+   },
+   {
+    "name": "s0011/segmentations/rib_left_6.nii.gz",
+    "crc32": 3878383598,
+    "comp": 8526,
+    "uncomp": 187414,
+    "localOffset": 151776978
+   },
+   {
+    "name": "s0011/segmentations/rib_left_7.nii.gz",
+    "crc32": 300419141,
+    "comp": 8669,
+    "uncomp": 187528,
+    "localOffset": 151785571
+   },
+   {
+    "name": "s0011/segmentations/rib_left_8.nii.gz",
+    "crc32": 1534317973,
+    "comp": 7904,
+    "uncomp": 186877,
+    "localOffset": 151794307
+   },
+   {
+    "name": "s0011/segmentations/rib_left_9.nii.gz",
+    "crc32": 2335921632,
+    "comp": 7630,
+    "uncomp": 186676,
+    "localOffset": 151802278
+   },
+   {
+    "name": "s0011/segmentations/rib_left_10.nii.gz",
+    "crc32": 441783018,
+    "comp": 6058,
+    "uncomp": 185520,
+    "localOffset": 151809975
+   },
+   {
+    "name": "s0011/segmentations/rib_left_11.nii.gz",
+    "crc32": 303704114,
+    "comp": 4775,
+    "uncomp": 184553,
+    "localOffset": 151816101
+   },
+   {
+    "name": "s0011/segmentations/rib_left_12.nii.gz",
+    "crc32": 2315245495,
+    "comp": 2305,
+    "uncomp": 182920,
+    "localOffset": 151820944
+   },
+   {
+    "name": "s0011/segmentations/rib_right_1.nii.gz",
+    "crc32": 1323035947,
+    "comp": 4071,
+    "uncomp": 184196,
+    "localOffset": 151823317
+   },
+   {
+    "name": "s0011/segmentations/rib_right_2.nii.gz",
+    "crc32": 1985441643,
+    "comp": 5019,
+    "uncomp": 184864,
+    "localOffset": 151827456
+   },
+   {
+    "name": "s0011/segmentations/rib_right_3.nii.gz",
+    "crc32": 1603841410,
+    "comp": 5820,
+    "uncomp": 185407,
+    "localOffset": 151832543
+   },
+   {
+    "name": "s0011/segmentations/rib_right_4.nii.gz",
+    "crc32": 754512179,
+    "comp": 7347,
+    "uncomp": 186617,
+    "localOffset": 151838431
+   },
+   {
+    "name": "s0011/segmentations/rib_right_5.nii.gz",
+    "crc32": 3339092428,
+    "comp": 7985,
+    "uncomp": 187029,
+    "localOffset": 151845846
+   },
+   {
+    "name": "s0011/segmentations/rib_right_6.nii.gz",
+    "crc32": 2652972995,
+    "comp": 8379,
+    "uncomp": 187353,
+    "localOffset": 151853899
+   },
+   {
+    "name": "s0011/segmentations/rib_right_7.nii.gz",
+    "crc32": 1547150858,
+    "comp": 8930,
+    "uncomp": 187727,
+    "localOffset": 151862346
+   },
+   {
+    "name": "s0011/segmentations/rib_right_8.nii.gz",
+    "crc32": 3109206553,
+    "comp": 8096,
+    "uncomp": 187040,
+    "localOffset": 151871344
+   },
+   {
+    "name": "s0011/segmentations/rib_right_9.nii.gz",
+    "crc32": 1402312476,
+    "comp": 7147,
+    "uncomp": 186396,
+    "localOffset": 151879508
+   },
+   {
+    "name": "s0011/segmentations/rib_right_10.nii.gz",
+    "crc32": 4119032087,
+    "comp": 5801,
+    "uncomp": 185331,
+    "localOffset": 151886723
+   },
+   {
+    "name": "s0011/segmentations/rib_right_11.nii.gz",
+    "crc32": 3350115725,
+    "comp": 4310,
+    "uncomp": 184208,
+    "localOffset": 151892593
+   },
+   {
+    "name": "s0011/segmentations/rib_right_12.nii.gz",
+    "crc32": 2268321351,
+    "comp": 2092,
+    "uncomp": 182780,
+    "localOffset": 151896972
+   },
+   {
+    "name": "s0011/segmentations/sternum.nii.gz",
+    "crc32": 1992124844,
+    "comp": 3699,
+    "uncomp": 44024,
+    "localOffset": 151899133
+   },
+   {
+    "name": "s0011/segmentations/costal_cartilages.nii.gz",
+    "crc32": 1331276418,
+    "comp": 16138,
+    "uncomp": 55168,
+    "localOffset": 151902896
+   }
+  ]
+ },
+ "geometry": {
+  "shape": [
+   311,
+   311,
+   431
+  ],
+  "spacingMm": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "affine": [
+   [
+    1.5,
+    0.0,
+    0.0,
+    -236.5449
+   ],
+   [
+    0.0,
+    1.5,
+    0.0,
+    -45.5449
+   ],
+   [
+    0.0,
+    0.0,
+    1.5,
+    -61.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "orientation": "RAS input; axial radiological display with anterior up and patient right on image left",
+  "huRange": [
+   -1550,
+   3710
+  ]
+ },
+ "display": {
+  "presets": [
+   {
+    "id": "soft",
+    "label": "Soft tissue",
+    "windowWidthHu": 400,
+    "windowLevelHu": 40
+   },
+   {
+    "id": "lung",
+    "label": "Lung",
+    "windowWidthHu": 1500,
+    "windowLevelHu": -600
+   },
+   {
+    "id": "bone",
+    "label": "Bone",
+    "windowWidthHu": 1800,
+    "windowLevelHu": 400
+   },
+   {
+    "id": "liver",
+    "label": "Liver",
+    "windowWidthHu": 150,
+    "windowLevelHu": 30
+   }
+  ],
+  "defaultPreset": "soft",
+  "sourceWidth": 311,
+  "sourceHeight": 311,
+  "crop": {
+   "x0": 0,
+   "y0": 52,
+   "w": 311,
+   "h": 219
+  },
+  "pixelSpacingMm": 1.5,
+  "hu": {
+   "width": 311,
+   "height": 219,
+   "dtype": "int16-le",
+   "method": "every voxel of the cropped native 311 x 311 plane, unresampled",
+   "rangeHu": [
+    -1550,
+    3710
+   ]
+  },
+  "defaultIndex": 40,
+  "frameCount": 96,
+  "preview": "/assets/ct-s0011/preview-z221-soft.webp"
+ },
+ "reference": {
+  "kind": "official TotalSegmentator dataset reference masks (not model output)",
+  "boundaryMethod": "skimage.measure.find_contours at the 0.5 binary-mask boundary; only exactly collinear points removed",
+  "coordinateSpace": "crop pixels; voxel centres on integer coordinates; render with viewBox -0.5 -0.5 311 219",
+  "emptyOnThisSubject": [
+   "brain",
+   "kidney_cyst_left",
+   "kidney_cyst_right",
+   "vertebrae_C1",
+   "vertebrae_C2",
+   "vertebrae_C3",
+   "vertebrae_C4",
+   "vertebrae_C5",
+   "vertebrae_C6"
+  ],
+  "maskSha256": {
+   "adrenal_gland_left.nii.gz": "7a28b49ed09f31b3568ad6543cf29c334e92b1b44a9c793efa7541cf72a35d19",
+   "adrenal_gland_right.nii.gz": "f364f154d7c68ce220a2aee6eb8df0afbb0834a881a4282cd59b59e31585084c",
+   "aorta.nii.gz": "29bdc338dcbd770846585b6c6c995b1e7ec798c0619d272d69d4e1732b202f55",
+   "atrial_appendage_left.nii.gz": "322b3e70cb5ff2551af27606aba96d515868ee50bed1d586d7b9808cf9d7a412",
+   "autochthon_left.nii.gz": "876a2763d57229a20f3c0a5d4dbc8082b60c097158a6efd888e4106da4b761b5",
+   "autochthon_right.nii.gz": "24d53c6372ae52bbb982fcbf4f169d1a33184c9d80343b9ec53b1bb4bd7c090b",
+   "brachiocephalic_trunk.nii.gz": "e0aca1b7550d20a14da7a22ea868520c1e0772b05b4d464f61f598ca1aa3f3f1",
+   "brachiocephalic_vein_left.nii.gz": "0650968550ade94f81f335a6bf79c35321da674db1973707f67ca7016647d3b6",
+   "brachiocephalic_vein_right.nii.gz": "b61037ec017137a0bb256277abf7746f0faf2d0d7b3086425ebb2f08e08d7c1e",
+   "brain.nii.gz": "348f9c6406c51a95dc34f472b557e4a96e2fb2f2bbe2b8d7b85e5faf8a521564",
+   "clavicula_left.nii.gz": "63a1b2d742a2e745f89fe016077084f37abafe3ae308106839a388b42ff94a06",
+   "clavicula_right.nii.gz": "d7815e08cb3f3babe8e480d55379d2ce90a47563589bfec4bc7dd53ae5a37ab7",
+   "colon.nii.gz": "e922d39aa6f9e281e421675c68da284396dfe4ea4c609198e603082e68bae0c1",
+   "common_carotid_artery_left.nii.gz": "44b2db25ada3e62d140a3a39c93bf7ff2906abe754ccec34e2991930657c285b",
+   "common_carotid_artery_right.nii.gz": "5a83a81bf2f4cc27ac6f7bb770e2b2387b1bdf7d0b3488aff538764fbc153da0",
+   "costal_cartilages.nii.gz": "e31f70c00b66ef1cc71c6c4b1ff7edf62e35ab8097ce55f5e76191144c486bfe",
+   "duodenum.nii.gz": "99cb5ddfc68e9ba822f9aa416919f68b9c68032c42e66b7b643b5af2f1dbf333",
+   "esophagus.nii.gz": "9ec352be220900bcc56099735caf1930f9ebbcaf660cbefd6c5afc8e823739e4",
+   "femur_left.nii.gz": "4f444fd4592246566c08b2c1f7c972e7b5b383d4fac36869185fbf3b8937afde",
+   "femur_right.nii.gz": "1471ca85aecf2343019b3484ccd2603dc303ade44bb3a2f56caa6dcba1fbcf5e",
+   "gallbladder.nii.gz": "1b30535dfcf0d6c87d02acd4eeb4846ebb50fbd063e3a9d41af18f6eff3ec138",
+   "gluteus_maximus_left.nii.gz": "852d711eb7977ea22b778d3ec65366a2c1fb6a479023acfa783d4b1ccd2b274d",
+   "gluteus_maximus_right.nii.gz": "ac177b816777965cdb5ebf79797218c3f73e0c49e6ea0f3a6bacf0e61fa8ed2b",
+   "gluteus_medius_left.nii.gz": "a022c3754be2241a747694fc4d84b8a5bb504889642881bd7ee877706d63bab6",
+   "gluteus_medius_right.nii.gz": "fa798913c4e4b2d68bc6769971cb17fa67da780e82f2994c41f76d0ef1a8c80d",
+   "gluteus_minimus_left.nii.gz": "7c9a9ed99ab2e641ae159cf1d2af1f6fbbc6ca626a2a014a2122f364b36f0848",
+   "gluteus_minimus_right.nii.gz": "95a1f5e3c3fe51ecf3bd40414b1da5f04d50144966ba38bc9372a59f7244f74e",
+   "heart.nii.gz": "7e8e1623bd2b229dae86600877d9c3658a199d90abc9429612e21d686025ebb2",
+   "hip_left.nii.gz": "a71ecc45c083fa027bf4fd40b74b7204ebb8042cf7918a09093a4da6ca5d4c84",
+   "hip_right.nii.gz": "1dbada4083562172ae1113ee19af2d18e03485933a6036d16a5fd987cc985cde",
+   "humerus_left.nii.gz": "d9f11ce3f207ceaf19a8a2a79654069a82bf74efa87010fd38b958bcb5695231",
+   "humerus_right.nii.gz": "ac90c316a807dd389483c55e14ba509e6549a59e08f4145246edff79b188cbd7",
+   "iliac_artery_left.nii.gz": "19157ca86465f06c11cdc4880e8e99372bb2f0b6a4e970445a7eacdd2c9fada8",
+   "iliac_artery_right.nii.gz": "ba0e86e91a4d64a862210cca4b25a5b1abb7d2ec31d5b9701b9997451dcae505",
+   "iliac_vena_left.nii.gz": "23e1fbfe0f09cd1301674268107116baed188a65297c025f3acbd2fea25b27a0",
+   "iliac_vena_right.nii.gz": "c546da1b93ff487f1614ad4b4df689335777c931adb78ac962b1101bfb65329e",
+   "iliopsoas_left.nii.gz": "ce2eff9f198e087d3c9ec60eeb850c18460e9c7195718d6c503c1965b6bdb57c",
+   "iliopsoas_right.nii.gz": "ec1d60c7a7872d440ba6fc292280a800716e4e695c786ce7d20631357e6c3064",
+   "inferior_vena_cava.nii.gz": "8906fad10511cbd5bc2681826ead98087f05d2d56b5234e6faf82f0ac96d338e",
+   "kidney_cyst_left.nii.gz": "348f9c6406c51a95dc34f472b557e4a96e2fb2f2bbe2b8d7b85e5faf8a521564",
+   "kidney_cyst_right.nii.gz": "348f9c6406c51a95dc34f472b557e4a96e2fb2f2bbe2b8d7b85e5faf8a521564",
+   "kidney_left.nii.gz": "16a7bb609e8c6cb2e584ef7b3fc1a8f5714a3d4ddcaa8b187975ede3964fead6",
+   "kidney_right.nii.gz": "1578210dd81e630a416c9ec01b32a2d5e92b857116896f40b46fa274e8ebee5d",
+   "liver.nii.gz": "58b7b2b5afa0a1fc3f2fda272fc438dd2a3a6d64b64a1fbc98baaee5cc2e6a52",
+   "lung_lower_lobe_left.nii.gz": "484858beb3cf388d46001d1ec1e816d68d6fe5393da0d35a7270f4033f5728f9",
+   "lung_lower_lobe_right.nii.gz": "d6c382d1bc31f906bb1b2a94f86de41c0b253927b52dd90562c4faca0ebb0f6b",
+   "lung_middle_lobe_right.nii.gz": "325edb72854bec9e1f22ee7cda91f74e44215daf223654edef993b5a281ca19d",
+   "lung_upper_lobe_left.nii.gz": "e62465a930e349ae5e65773846964db680ff38267e6c589a88612fdf7d57341a",
+   "lung_upper_lobe_right.nii.gz": "89dce6a7e03bd4265fe2020fd864478d0a39f07410dc89fc90775fc16d94f178",
+   "pancreas.nii.gz": "156e19988833c1d78e74df50df6623618d99312aeb66db806a1b083a57282003",
+   "portal_vein_and_splenic_vein.nii.gz": "25e5eeebe609ce60627642b1ca843f01b272612e9a1161f27bdab845cccb3adb",
+   "prostate.nii.gz": "28f7009806e313e80cb3c0d7d56625ffdb2b6630ddd7aacc61afb9a848153dee",
+   "pulmonary_vein.nii.gz": "ada12333637c6df0b06940bb9e752565e8289e32d35a25cf4a43708d9df419ac",
+   "rib_left_1.nii.gz": "804eb1f9a56e7349a4b5e1006a7ecb559db15c73ad60a29f6409a56b7c96c4d3",
+   "rib_left_10.nii.gz": "7581b567c5bad777af514da8e7331b6b0c0671019a51e835baa0ee794be83ccb",
+   "rib_left_11.nii.gz": "e8b45b517038c7a3f04e70dd899a8e2eeb0c88ad64ddaf8e2dee310e151ae48a",
+   "rib_left_12.nii.gz": "ae1c8ab254e305b49b75511aacacaca4d900d8ad73272a8713f438d48fc73d5f",
+   "rib_left_2.nii.gz": "742fdc250ad7193db591e82407885d0a4df95981b5f3496355771577d3b45a4e",
+   "rib_left_3.nii.gz": "dc4b161d1e70629af777de25e9328d67247989e71bd34b7eb9a024832b667d7f",
+   "rib_left_4.nii.gz": "620dd9299542f2b0b0a107a7d5ddbe76ff3194873a248e68b0853e5038e66a21",
+   "rib_left_5.nii.gz": "273dbe8a447d58b35bd66badc4b5a56a9ab7e1070357fbc326025b123eaaaa42",
+   "rib_left_6.nii.gz": "44deb037483e01a91c225c67edc031a34384a5cdc8fb91bcc662395a0fb437be",
+   "rib_left_7.nii.gz": "69aa15e1dff7893e27442efe67aebd1a25693b685e3e5209fc587c1e338863b8",
+   "rib_left_8.nii.gz": "5062a8399a1e808e1411ab30fd1bea347c28c4f23ecd36db4e8361f20637b3c3",
+   "rib_left_9.nii.gz": "44bc822fa88023ffff96e85f0d383ce9daea4a0391150a11d61e59b163770c7b",
+   "rib_right_1.nii.gz": "ebb259d164bf2398a28f04138d009442a7c9af844e175f3a2df6fe93085f2280",
+   "rib_right_10.nii.gz": "e2aacce4a261bee86a95bf74ae69a967ecd7c6caad3c5146ee5732b7079b84a1",
+   "rib_right_11.nii.gz": "c95e400af9445042679ac0f9663b42638fcf6352d089174be838dcf425fbc667",
+   "rib_right_12.nii.gz": "c3415d2170b964b71749b3a4f61ad4b3c649fa33394b6b0ff3d29a8d709a83ea",
+   "rib_right_2.nii.gz": "b26c3c72375e211bfe572e5e032747d96fe618d53d4256d6e4d31b96677ba1b7",
+   "rib_right_3.nii.gz": "87973341683adf898e19d1b4a15c1c1cc504562588b9522fdccd6e446f494986",
+   "rib_right_4.nii.gz": "db07dae88c1bb5a55f6efb48e7797d37b705db0a1dddb3c07a8f6547a0fb4c91",
+   "rib_right_5.nii.gz": "82b991348093f3bbeb7327af515b5d564e9d298de3affadd2580ff964391150c",
+   "rib_right_6.nii.gz": "4ad3aaae76d274f342e193db85a6dff4cdb1022c3e953fbce0a1501f0e8432b7",
+   "rib_right_7.nii.gz": "023701cbdda2d05e83095dd79075a8971a2d2f3b63777fc2da72d09c6f4c723b",
+   "rib_right_8.nii.gz": "f260f9d46454469eaaaf41e341f67a1a26a195c9deb9534ad9dba20bc3903717",
+   "rib_right_9.nii.gz": "22c95f68aa07b0ddacb85e3dd7994a33dd21eb176873880976a02374c3657cad",
+   "sacrum.nii.gz": "90fea15e74f884284c76143889b0fb986bbd4d6d30a2dc36a318825d81df51cc",
+   "scapula_left.nii.gz": "f46b87996d04b90ae7f3fa986288f4b3cf9ee88842b240b138e727fc45e9cf76",
+   "scapula_right.nii.gz": "30dc71234fdef6ff49f631fa780f636f563416ac2a58608cf6960fc8a89121c1",
+   "skull.nii.gz": "cbc2c2f2865ac607544773deac062bd1b2ea90c70ccfe10463bc228cf444f522",
+   "small_bowel.nii.gz": "e47e0d65851e0533d33e2551099d960fba8cce2e8e4caa5cab27b31dc4db458e",
+   "spinal_cord.nii.gz": "137b540ece825e02dea9622cae6298cbf3538fd20712b63360481e6a8d2d55ae",
+   "spleen.nii.gz": "e16ef858218b426bb6829573547d3a06fc31c6d157d03d4175847f34e140ea90",
+   "sternum.nii.gz": "70cf0e4f4830b9d64ab3745f3132c0437f1de1179383350502f63aad5eb3182b",
+   "stomach.nii.gz": "48ed15934ccf324c6fb3e817faffdb156ca36646cf801249a69e39c559424a5e",
+   "subclavian_artery_left.nii.gz": "2ae5c9776c636455c483817a5dafdd6dc462c9ad9b1bc5fb53b92c4023c66041",
+   "subclavian_artery_right.nii.gz": "e8ee4ee7bfb589328e8f3fc04b0afde3b8a97bd59c9637afb7ae2e32c4cf1eb4",
+   "superior_vena_cava.nii.gz": "89a5fcec6241a1ee63c0f89e8b48bbf6834eb4f3bae64071675e4c223ecea2aa",
+   "thyroid_gland.nii.gz": "dd3f5a41ab07f5fcc6ee297c744fa188337ad211e6c6238d0967855da82c2147",
+   "trachea.nii.gz": "46713098e468084de19f7f0d3b90d9551aca22404e700f92738be56b68cd822e",
+   "urinary_bladder.nii.gz": "bd2eed78684535b9d3aecd9a7b821c32ac43af2bf35183ec396efcf479366eb1",
+   "vertebrae_C1.nii.gz": "34ae4d86e0b4574cbb7f8140c80ddb876b9cf98a03f3860c8c176712e1de4f75",
+   "vertebrae_C2.nii.gz": "897e9af59433933a681ec24d2dbdc6ad6588b1248ecaddd93cddcc13b64e69e9",
+   "vertebrae_C3.nii.gz": "6405c01cc0384edda71f4207c99aa22c2e112d7df5629b3aec5fe44866bfb5e5",
+   "vertebrae_C4.nii.gz": "2836ff84c031c4078cc2da7946cd3a1ba3b722735a43bbd6fd7a3a6cd4ab40b7",
+   "vertebrae_C5.nii.gz": "648bd06e312c6ec53ff89ab7fd364af61466c8b12aa65a6abbc8e705d6395571",
+   "vertebrae_C6.nii.gz": "f265b9af91aeb95b249dd26a0313c36cf2397294831fee2b3bbb9e55a6a681d3",
+   "vertebrae_C7.nii.gz": "79aaf3a637e35b5e4876a5edbf4835194c9c1563fef4356481b7da063eaf44d5",
+   "vertebrae_L1.nii.gz": "80932d67c00d10f7a33c834fd46bdb28088cdeef84b58b4ace7cd0d1dcfb4002",
+   "vertebrae_L2.nii.gz": "3b28a2621f0e3b1df27cc7e8db61e709fe8c834d09a0e5dd4ab68c6eb5fd43c6",
+   "vertebrae_L3.nii.gz": "b525406fd318831216dae10340fb7b2d75b96de6d25a456de1f6525be3042e76",
+   "vertebrae_L4.nii.gz": "c4e00a3358b9a02bed8b2896a7cb22c2205ec1ff801c66c78686c73990d2c3ab",
+   "vertebrae_L5.nii.gz": "bfac50b5a48db553bd31fdcb2cc70592a39a8430af0246fa89935c73bd1565c6",
+   "vertebrae_S1.nii.gz": "0edd992eb1f665e9fa9d7394ecf06e59445602ecf2fc22d5d94d54fc2b810d95",
+   "vertebrae_T1.nii.gz": "c91033ff88fa609f111b084d267f29696b4057ffdb03698422ad599803e1cbe0",
+   "vertebrae_T10.nii.gz": "cff505895a29d931050ebd6e720b15b61a0350892de9cebff425c5038cb81090",
+   "vertebrae_T11.nii.gz": "a34cb8320ed2517ef3424c57134bbffae03e98b6e09f9bc9982264741e7a5ec0",
+   "vertebrae_T12.nii.gz": "6e41724abd63fd94273df63049dc5f9e39b46a99aa3731b5747ec43985c09749",
+   "vertebrae_T2.nii.gz": "19206389318b4905d1d1a1035320cac065a281abea92ffaa1e9c059345f722f9",
+   "vertebrae_T3.nii.gz": "0245c086769f2d6b69119ea7716725f93b8cdbb7051550374a3f089afc2d8b12",
+   "vertebrae_T4.nii.gz": "b431b2081623d96589f5620e94404abe2bfa729aa7156e0749420416ec81151c",
+   "vertebrae_T5.nii.gz": "be620ae4a6655074d313edb94ba250c3d8e68fa73ab3c45092a6d806fcec1b6d",
+   "vertebrae_T6.nii.gz": "e047e74ec4c06a21e5b584ccbe0277392537ed04eb9253e4ef6878fd8f8f84fa",
+   "vertebrae_T7.nii.gz": "737b3ac2f513ffebd0347dcb28793d5d39e38f6c2389298a4b39e64d0f2de3af",
+   "vertebrae_T8.nii.gz": "620c86f5b98dbebd4c60d85d63135924d19eac63072ea541446b644d8d9dcc99",
+   "vertebrae_T9.nii.gz": "4c63089ce956f3b1a85374034fdec447d66c05eebd526eb9045bda8b0383ffd5"
+  }
+ },
+ "groups": [
+  {
+   "id": "liver",
+   "label": "Liver",
+   "colour": "#f0a63c",
+   "defaultOn": true,
+   "structures": [
+    "liver"
+   ]
+  },
+  {
+   "id": "spleen",
+   "label": "Spleen",
+   "colour": "#b892ff",
+   "defaultOn": true,
+   "structures": [
+    "spleen"
+   ]
+  },
+  {
+   "id": "kidneys",
+   "label": "Kidneys",
+   "colour": "#ffe066",
+   "defaultOn": true,
+   "structures": [
+    "kidney_left",
+    "kidney_right"
+   ]
+  },
+  {
+   "id": "aorta",
+   "label": "Aorta",
+   "colour": "#ff5c5c",
+   "defaultOn": true,
+   "structures": [
+    "aorta"
+   ]
+  },
+  {
+   "id": "lungs",
+   "label": "Lungs",
+   "colour": "#5cb8ff",
+   "defaultOn": true,
+   "structures": [
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right"
+   ]
+  },
+  {
+   "id": "heart",
+   "label": "Heart",
+   "colour": "#ff82b4",
+   "defaultOn": true,
+   "structures": [
+    "heart"
+   ]
+  },
+  {
+   "id": "vertebrae",
+   "label": "Vertebrae",
+   "colour": "#4fe0c4",
+   "defaultOn": true,
+   "structures": [
+    "vertebrae_C7",
+    "vertebrae_L1",
+    "vertebrae_L2",
+    "vertebrae_L3",
+    "vertebrae_L4",
+    "vertebrae_L5",
+    "vertebrae_S1",
+    "vertebrae_T1",
+    "vertebrae_T10",
+    "vertebrae_T11",
+    "vertebrae_T12",
+    "vertebrae_T2",
+    "vertebrae_T3",
+    "vertebrae_T4",
+    "vertebrae_T5",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "vertebrae_T9"
+   ]
+  },
+  {
+   "id": "pancreas",
+   "label": "Pancreas",
+   "colour": "#ef6bff",
+   "defaultOn": true,
+   "structures": [
+    "pancreas"
+   ]
+  },
+  {
+   "id": "stomach",
+   "label": "Stomach",
+   "colour": "#a6e85c",
+   "defaultOn": true,
+   "structures": [
+    "stomach"
+   ]
+  },
+  {
+   "id": "gallbladder",
+   "label": "Gallbladder",
+   "colour": "#3ddc84",
+   "defaultOn": false,
+   "structures": [
+    "gallbladder"
+   ]
+  },
+  {
+   "id": "duodenum",
+   "label": "Duodenum",
+   "colour": "#ffb38a",
+   "defaultOn": false,
+   "structures": [
+    "duodenum"
+   ]
+  },
+  {
+   "id": "small_bowel",
+   "label": "Small bowel",
+   "colour": "#ffd1a6",
+   "defaultOn": false,
+   "structures": [
+    "small_bowel"
+   ]
+  },
+  {
+   "id": "colon",
+   "label": "Colon",
+   "colour": "#d9a66b",
+   "defaultOn": false,
+   "structures": [
+    "colon"
+   ]
+  },
+  {
+   "id": "esophagus",
+   "label": "Esophagus",
+   "colour": "#ff9ecf",
+   "defaultOn": false,
+   "structures": [
+    "esophagus"
+   ]
+  },
+  {
+   "id": "trachea",
+   "label": "Trachea",
+   "colour": "#9fd8ff",
+   "defaultOn": false,
+   "structures": [
+    "trachea"
+   ]
+  },
+  {
+   "id": "adrenal_glands",
+   "label": "Adrenal glands",
+   "colour": "#fff3a3",
+   "defaultOn": false,
+   "structures": [
+    "adrenal_gland_left",
+    "adrenal_gland_right"
+   ]
+  },
+  {
+   "id": "urinary_bladder",
+   "label": "Urinary bladder",
+   "colour": "#ffe9a8",
+   "defaultOn": false,
+   "structures": [
+    "urinary_bladder"
+   ]
+  },
+  {
+   "id": "prostate",
+   "label": "Prostate",
+   "colour": "#c9a2ff",
+   "defaultOn": false,
+   "structures": [
+    "prostate"
+   ]
+  },
+  {
+   "id": "thyroid_gland",
+   "label": "Thyroid gland",
+   "colour": "#ffa3a3",
+   "defaultOn": false,
+   "structures": [
+    "thyroid_gland"
+   ]
+  },
+  {
+   "id": "veins",
+   "label": "Major veins",
+   "colour": "#6f9bff",
+   "defaultOn": false,
+   "structures": [
+    "brachiocephalic_vein_left",
+    "brachiocephalic_vein_right",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "pulmonary_vein",
+    "superior_vena_cava"
+   ]
+  },
+  {
+   "id": "arteries",
+   "label": "Other arteries",
+   "colour": "#ff8f70",
+   "defaultOn": false,
+   "structures": [
+    "brachiocephalic_trunk",
+    "common_carotid_artery_left",
+    "common_carotid_artery_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "subclavian_artery_left",
+    "subclavian_artery_right"
+   ]
+  },
+  {
+   "id": "atrial_appendage",
+   "label": "Left atrial appendage",
+   "colour": "#ffb3d9",
+   "defaultOn": false,
+   "structures": [
+    "atrial_appendage_left"
+   ]
+  },
+  {
+   "id": "spinal_cord",
+   "label": "Spinal cord",
+   "colour": "#f5f5f5",
+   "defaultOn": false,
+   "structures": [
+    "spinal_cord"
+   ]
+  },
+  {
+   "id": "ribs",
+   "label": "Ribs, sternum and costal cartilage",
+   "colour": "#9ee6d8",
+   "defaultOn": false,
+   "structures": [
+    "costal_cartilages",
+    "rib_left_1",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_left_2",
+    "rib_left_3",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_1",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "rib_right_2",
+    "rib_right_3",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "sternum"
+   ]
+  },
+  {
+   "id": "pelvis",
+   "label": "Hip bones and sacrum",
+   "colour": "#7fd1b9",
+   "defaultOn": false,
+   "structures": [
+    "hip_left",
+    "hip_right",
+    "sacrum"
+   ]
+  },
+  {
+   "id": "femurs",
+   "label": "Femurs",
+   "colour": "#b5e3a8",
+   "defaultOn": false,
+   "structures": [
+    "femur_left",
+    "femur_right"
+   ]
+  },
+  {
+   "id": "shoulder",
+   "label": "Clavicles, scapulae and humeri",
+   "colour": "#c2e8a0",
+   "defaultOn": false,
+   "structures": [
+    "clavicula_left",
+    "clavicula_right",
+    "humerus_left",
+    "humerus_right",
+    "scapula_left",
+    "scapula_right"
+   ]
+  },
+  {
+   "id": "skull",
+   "label": "Skull",
+   "colour": "#e0e0b0",
+   "defaultOn": false,
+   "structures": [
+    "skull"
+   ]
+  },
+  {
+   "id": "gluteal",
+   "label": "Gluteal muscles",
+   "colour": "#ff9e9e",
+   "defaultOn": false,
+   "structures": [
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_left",
+    "gluteus_minimus_right"
+   ]
+  },
+  {
+   "id": "iliopsoas",
+   "label": "Iliopsoas",
+   "colour": "#ffc27a",
+   "defaultOn": false,
+   "structures": [
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "id": "back_muscles",
+   "label": "Back muscles",
+   "colour": "#e6b3ff",
+   "defaultOn": false,
+   "structures": [
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  }
+ ],
+ "structures": [
+  {
+   "id": "liver",
+   "label": "Liver",
+   "group": "liver",
+   "sourceZRange": [
+    160,
+    292
+   ],
+   "voxelCount": 579780
+  },
+  {
+   "id": "spleen",
+   "label": "Spleen",
+   "group": "spleen",
+   "sourceZRange": [
+    215,
+    268
+   ],
+   "voxelCount": 55902
+  },
+  {
+   "id": "kidney_left",
+   "label": "Left kidney",
+   "group": "kidneys",
+   "sourceZRange": [
+    172,
+    242
+   ],
+   "voxelCount": 45807
+  },
+  {
+   "id": "kidney_right",
+   "label": "Right kidney",
+   "group": "kidneys",
+   "sourceZRange": [
+    158,
+    222
+   ],
+   "voxelCount": 46243
+  },
+  {
+   "id": "aorta",
+   "label": "Aorta",
+   "group": "aorta",
+   "sourceZRange": [
+    148,
+    382
+   ],
+   "voxelCount": 56939
+  },
+  {
+   "id": "lung_lower_lobe_left",
+   "label": "Left lung, lower lobe",
+   "group": "lungs",
+   "sourceZRange": [
+    235,
+    381
+   ],
+   "voxelCount": 399740
+  },
+  {
+   "id": "lung_lower_lobe_right",
+   "label": "Right lung, lower lobe",
+   "group": "lungs",
+   "sourceZRange": [
+    222,
+    366
+   ],
+   "voxelCount": 413700
+  },
+  {
+   "id": "lung_middle_lobe_right",
+   "label": "Right lung, middle lobe",
+   "group": "lungs",
+   "sourceZRange": [
+    274,
+    342
+   ],
+   "voxelCount": 113023
+  },
+  {
+   "id": "lung_upper_lobe_left",
+   "label": "Left lung, upper lobe",
+   "group": "lungs",
+   "sourceZRange": [
+    262,
+    418
+   ],
+   "voxelCount": 354805
+  },
+  {
+   "id": "lung_upper_lobe_right",
+   "label": "Right lung, upper lobe",
+   "group": "lungs",
+   "sourceZRange": [
+    332,
+    422
+   ],
+   "voxelCount": 288638
+  },
+  {
+   "id": "heart",
+   "label": "Heart",
+   "group": "heart",
+   "sourceZRange": [
+    279,
+    362
+   ],
+   "voxelCount": 147727
+  },
+  {
+   "id": "vertebrae_C7",
+   "label": "Vertebra C7",
+   "group": "vertebrae",
+   "sourceZRange": [
+    430,
+    430
+   ],
+   "voxelCount": 5
+  },
+  {
+   "id": "vertebrae_L1",
+   "label": "Vertebra L1",
+   "group": "vertebrae",
+   "sourceZRange": [
+    203,
+    236
+   ],
+   "voxelCount": 16618
+  },
+  {
+   "id": "vertebrae_L2",
+   "label": "Vertebra L2",
+   "group": "vertebrae",
+   "sourceZRange": [
+    178,
+    213
+   ],
+   "voxelCount": 18450
+  },
+  {
+   "id": "vertebrae_L3",
+   "label": "Vertebra L3",
+   "group": "vertebrae",
+   "sourceZRange": [
+    154,
+    189
+   ],
+   "voxelCount": 20341
+  },
+  {
+   "id": "vertebrae_L4",
+   "label": "Vertebra L4",
+   "group": "vertebrae",
+   "sourceZRange": [
+    134,
+    166
+   ],
+   "voxelCount": 19719
+  },
+  {
+   "id": "vertebrae_L5",
+   "label": "Vertebra L5",
+   "group": "vertebrae",
+   "sourceZRange": [
+    114,
+    144
+   ],
+   "voxelCount": 16968
+  },
+  {
+   "id": "vertebrae_S1",
+   "label": "Vertebra S1",
+   "group": "vertebrae",
+   "sourceZRange": [
+    98,
+    116
+   ],
+   "voxelCount": 5063
+  },
+  {
+   "id": "vertebrae_T1",
+   "label": "Vertebra T1",
+   "group": "vertebrae",
+   "sourceZRange": [
+    417,
+    430
+   ],
+   "voxelCount": 4714
+  },
+  {
+   "id": "vertebrae_T10",
+   "label": "Vertebra T10",
+   "group": "vertebrae",
+   "sourceZRange": [
+    266,
+    299
+   ],
+   "voxelCount": 12004
+  },
+  {
+   "id": "vertebrae_T11",
+   "label": "Vertebra T11",
+   "group": "vertebrae",
+   "sourceZRange": [
+    251,
+    279
+   ],
+   "voxelCount": 12903
+  },
+  {
+   "id": "vertebrae_T12",
+   "label": "Vertebra T12",
+   "group": "vertebrae",
+   "sourceZRange": [
+    228,
+    258
+   ],
+   "voxelCount": 14951
+  },
+  {
+   "id": "vertebrae_T2",
+   "label": "Vertebra T2",
+   "group": "vertebrae",
+   "sourceZRange": [
+    403,
+    429
+   ],
+   "voxelCount": 7747
+  },
+  {
+   "id": "vertebrae_T3",
+   "label": "Vertebra T3",
+   "group": "vertebrae",
+   "sourceZRange": [
+    386,
+    414
+   ],
+   "voxelCount": 7300
+  },
+  {
+   "id": "vertebrae_T4",
+   "label": "Vertebra T4",
+   "group": "vertebrae",
+   "sourceZRange": [
+    362,
+    399
+   ],
+   "voxelCount": 10312
+  },
+  {
+   "id": "vertebrae_T5",
+   "label": "Vertebra T5",
+   "group": "vertebrae",
+   "sourceZRange": [
+    345,
+    384
+   ],
+   "voxelCount": 10404
+  },
+  {
+   "id": "vertebrae_T6",
+   "label": "Vertebra T6",
+   "group": "vertebrae",
+   "sourceZRange": [
+    329,
+    365
+   ],
+   "voxelCount": 8353
+  },
+  {
+   "id": "vertebrae_T7",
+   "label": "Vertebra T7",
+   "group": "vertebrae",
+   "sourceZRange": [
+    313,
+    352
+   ],
+   "voxelCount": 8511
+  },
+  {
+   "id": "vertebrae_T8",
+   "label": "Vertebra T8",
+   "group": "vertebrae",
+   "sourceZRange": [
+    293,
+    336
+   ],
+   "voxelCount": 10193
+  },
+  {
+   "id": "vertebrae_T9",
+   "label": "Vertebra T9",
+   "group": "vertebrae",
+   "sourceZRange": [
+    279,
+    318
+   ],
+   "voxelCount": 11059
+  },
+  {
+   "id": "pancreas",
+   "label": "Pancreas",
+   "group": "pancreas",
+   "sourceZRange": [
+    180,
+    240
+   ],
+   "voxelCount": 30664
+  },
+  {
+   "id": "stomach",
+   "label": "Stomach",
+   "group": "stomach",
+   "sourceZRange": [
+    190,
+    272
+   ],
+   "voxelCount": 103421
+  },
+  {
+   "id": "gallbladder",
+   "label": "Gallbladder",
+   "group": "gallbladder",
+   "sourceZRange": [
+    196,
+    226
+   ],
+   "voxelCount": 7906
+  },
+  {
+   "id": "duodenum",
+   "label": "Duodenum",
+   "group": "duodenum",
+   "sourceZRange": [
+    164,
+    225
+   ],
+   "voxelCount": 16235
+  },
+  {
+   "id": "small_bowel",
+   "label": "Small bowel",
+   "group": "small_bowel",
+   "sourceZRange": [
+    84,
+    222
+   ],
+   "voxelCount": 367736
+  },
+  {
+   "id": "colon",
+   "label": "Colon",
+   "group": "colon",
+   "sourceZRange": [
+    34,
+    253
+   ],
+   "voxelCount": 206942
+  },
+  {
+   "id": "esophagus",
+   "label": "Esophagus",
+   "group": "esophagus",
+   "sourceZRange": [
+    264,
+    426
+   ],
+   "voxelCount": 10066
+  },
+  {
+   "id": "trachea",
+   "label": "Trachea",
+   "group": "trachea",
+   "sourceZRange": [
+    340,
+    424
+   ],
+   "voxelCount": 10491
+  },
+  {
+   "id": "adrenal_gland_left",
+   "label": "Left adrenal gland",
+   "group": "adrenal_glands",
+   "sourceZRange": [
+    215,
+    244
+   ],
+   "voxelCount": 1362
+  },
+  {
+   "id": "adrenal_gland_right",
+   "label": "Right adrenal gland",
+   "group": "adrenal_glands",
+   "sourceZRange": [
+    215,
+    236
+   ],
+   "voxelCount": 1204
+  },
+  {
+   "id": "urinary_bladder",
+   "label": "Urinary bladder",
+   "group": "urinary_bladder",
+   "sourceZRange": [
+    36,
+    68
+   ],
+   "voxelCount": 55701
+  },
+  {
+   "id": "prostate",
+   "label": "Prostate",
+   "group": "prostate",
+   "sourceZRange": [
+    24,
+    46
+   ],
+   "voxelCount": 6565
+  },
+  {
+   "id": "thyroid_gland",
+   "label": "Thyroid gland",
+   "group": "thyroid_gland",
+   "sourceZRange": [
+    411,
+    430
+   ],
+   "voxelCount": 2782
+  },
+  {
+   "id": "brachiocephalic_vein_left",
+   "label": "Left brachiocephalic vein",
+   "group": "veins",
+   "sourceZRange": [
+    374,
+    408
+   ],
+   "voxelCount": 4890
+  },
+  {
+   "id": "brachiocephalic_vein_right",
+   "label": "Right brachiocephalic vein",
+   "group": "veins",
+   "sourceZRange": [
+    380,
+    410
+   ],
+   "voxelCount": 1217
+  },
+  {
+   "id": "iliac_vena_left",
+   "label": "Left iliac vein",
+   "group": "veins",
+   "sourceZRange": [
+    31,
+    141
+   ],
+   "voxelCount": 9609
+  },
+  {
+   "id": "iliac_vena_right",
+   "label": "Right iliac vein",
+   "group": "veins",
+   "sourceZRange": [
+    30,
+    138
+   ],
+   "voxelCount": 8180
+  },
+  {
+   "id": "inferior_vena_cava",
+   "label": "Inferior vena cava",
+   "group": "veins",
+   "sourceZRange": [
+    136,
+    310
+   ],
+   "voxelCount": 21924
+  },
+  {
+   "id": "portal_vein_and_splenic_vein",
+   "label": "Portal and splenic vein",
+   "group": "veins",
+   "sourceZRange": [
+    214,
+    250
+   ],
+   "voxelCount": 8528
+  },
+  {
+   "id": "pulmonary_vein",
+   "label": "Pulmonary vein",
+   "group": "veins",
+   "sourceZRange": [
+    306,
+    346
+   ],
+   "voxelCount": 5390
+  },
+  {
+   "id": "superior_vena_cava",
+   "label": "Superior vena cava",
+   "group": "veins",
+   "sourceZRange": [
+    330,
+    381
+   ],
+   "voxelCount": 4508
+  },
+  {
+   "id": "brachiocephalic_trunk",
+   "label": "Brachiocephalic trunk",
+   "group": "arteries",
+   "sourceZRange": [
+    382,
+    409
+   ],
+   "voxelCount": 1525
+  },
+  {
+   "id": "common_carotid_artery_left",
+   "label": "Left common carotid artery",
+   "group": "arteries",
+   "sourceZRange": [
+    381,
+    430
+   ],
+   "voxelCount": 1028
+  },
+  {
+   "id": "common_carotid_artery_right",
+   "label": "Right common carotid artery",
+   "group": "arteries",
+   "sourceZRange": [
+    409,
+    430
+   ],
+   "voxelCount": 480
+  },
+  {
+   "id": "iliac_artery_left",
+   "label": "Left iliac artery",
+   "group": "arteries",
+   "sourceZRange": [
+    29,
+    149
+   ],
+   "voxelCount": 3977
+  },
+  {
+   "id": "iliac_artery_right",
+   "label": "Right iliac artery",
+   "group": "arteries",
+   "sourceZRange": [
+    32,
+    147
+   ],
+   "voxelCount": 3821
+  },
+  {
+   "id": "subclavian_artery_left",
+   "label": "Left subclavian artery",
+   "group": "arteries",
+   "sourceZRange": [
+    382,
+    417
+   ],
+   "voxelCount": 2113
+  },
+  {
+   "id": "subclavian_artery_right",
+   "label": "Right subclavian artery",
+   "group": "arteries",
+   "sourceZRange": [
+    406,
+    422
+   ],
+   "voxelCount": 1730
+  },
+  {
+   "id": "atrial_appendage_left",
+   "label": "Left atrial appendage",
+   "group": "atrial_appendage",
+   "sourceZRange": [
+    325,
+    342
+   ],
+   "voxelCount": 1327
+  },
+  {
+   "id": "spinal_cord",
+   "label": "Spinal cord",
+   "group": "spinal_cord",
+   "sourceZRange": [
+    100,
+    430
+   ],
+   "voxelCount": 20110
+  },
+  {
+   "id": "costal_cartilages",
+   "label": "Costal cartilages",
+   "group": "ribs",
+   "sourceZRange": [
+    195,
+    403
+   ],
+   "voxelCount": 43595
+  },
+  {
+   "id": "rib_left_1",
+   "label": "Left rib 1",
+   "group": "ribs",
+   "sourceZRange": [
+    386,
+    430
+   ],
+   "voxelCount": 3486
+  },
+  {
+   "id": "rib_left_10",
+   "label": "Left rib 10",
+   "group": "ribs",
+   "sourceZRange": [
+    209,
+    294
+   ],
+   "voxelCount": 4943
+  },
+  {
+   "id": "rib_left_11",
+   "label": "Left rib 11",
+   "group": "ribs",
+   "sourceZRange": [
+    197,
+    274
+   ],
+   "voxelCount": 2971
+  },
+  {
+   "id": "rib_left_12",
+   "label": "Left rib 12",
+   "group": "ribs",
+   "sourceZRange": [
+    202,
+    246
+   ],
+   "voxelCount": 945
+  },
+  {
+   "id": "rib_left_2",
+   "label": "Left rib 2",
+   "group": "ribs",
+   "sourceZRange": [
+    375,
+    423
+   ],
+   "voxelCount": 4036
+  },
+  {
+   "id": "rib_left_3",
+   "label": "Left rib 3",
+   "group": "ribs",
+   "sourceZRange": [
+    352,
+    409
+   ],
+   "voxelCount": 4948
+  },
+  {
+   "id": "rib_left_4",
+   "label": "Left rib 4",
+   "group": "ribs",
+   "sourceZRange": [
+    329,
+    393
+   ],
+   "voxelCount": 6507
+  },
+  {
+   "id": "rib_left_5",
+   "label": "Left rib 5",
+   "group": "ribs",
+   "sourceZRange": [
+    304,
+    379
+   ],
+   "voxelCount": 7254
+  },
+  {
+   "id": "rib_left_6",
+   "label": "Left rib 6",
+   "group": "ribs",
+   "sourceZRange": [
+    277,
+    366
+   ],
+   "voxelCount": 8798
+  },
+  {
+   "id": "rib_left_7",
+   "label": "Left rib 7",
+   "group": "ribs",
+   "sourceZRange": [
+    256,
+    350
+   ],
+   "voxelCount": 8686
+  },
+  {
+   "id": "rib_left_8",
+   "label": "Left rib 8",
+   "group": "ribs",
+   "sourceZRange": [
+    239,
+    332
+   ],
+   "voxelCount": 6974
+  },
+  {
+   "id": "rib_left_9",
+   "label": "Left rib 9",
+   "group": "ribs",
+   "sourceZRange": [
+    226,
+    313
+   ],
+   "voxelCount": 6547
+  },
+  {
+   "id": "rib_right_1",
+   "label": "Right rib 1",
+   "group": "ribs",
+   "sourceZRange": [
+    392,
+    430
+   ],
+   "voxelCount": 3279
+  },
+  {
+   "id": "rib_right_10",
+   "label": "Right rib 10",
+   "group": "ribs",
+   "sourceZRange": [
+    212,
+    296
+   ],
+   "voxelCount": 4721
+  },
+  {
+   "id": "rib_right_11",
+   "label": "Right rib 11",
+   "group": "ribs",
+   "sourceZRange": [
+    198,
+    268
+   ],
+   "voxelCount": 2953
+  },
+  {
+   "id": "rib_right_12",
+   "label": "Right rib 12",
+   "group": "ribs",
+   "sourceZRange": [
+    202,
+    242
+   ],
+   "voxelCount": 940
+  },
+  {
+   "id": "rib_right_2",
+   "label": "Right rib 2",
+   "group": "ribs",
+   "sourceZRange": [
+    378,
+    428
+   ],
+   "voxelCount": 4216
+  },
+  {
+   "id": "rib_right_3",
+   "label": "Right rib 3",
+   "group": "ribs",
+   "sourceZRange": [
+    358,
+    413
+   ],
+   "voxelCount": 5032
+  },
+  {
+   "id": "rib_right_4",
+   "label": "Right rib 4",
+   "group": "ribs",
+   "sourceZRange": [
+    335,
+    397
+   ],
+   "voxelCount": 7047
+  },
+  {
+   "id": "rib_right_5",
+   "label": "Right rib 5",
+   "group": "ribs",
+   "sourceZRange": [
+    311,
+    383
+   ],
+   "voxelCount": 8150
+  },
+  {
+   "id": "rib_right_6",
+   "label": "Right rib 6",
+   "group": "ribs",
+   "sourceZRange": [
+    287,
+    367
+   ],
+   "voxelCount": 8910
+  },
+  {
+   "id": "rib_right_7",
+   "label": "Right rib 7",
+   "group": "ribs",
+   "sourceZRange": [
+    262,
+    352
+   ],
+   "voxelCount": 9161
+  },
+  {
+   "id": "rib_right_8",
+   "label": "Right rib 8",
+   "group": "ribs",
+   "sourceZRange": [
+    245,
+    334
+   ],
+   "voxelCount": 7183
+  },
+  {
+   "id": "rib_right_9",
+   "label": "Right rib 9",
+   "group": "ribs",
+   "sourceZRange": [
+    230,
+    316
+   ],
+   "voxelCount": 6202
+  },
+  {
+   "id": "sternum",
+   "label": "Sternum",
+   "group": "ribs",
+   "sourceZRange": [
+    297,
+    405
+   ],
+   "voxelCount": 19996
+  },
+  {
+   "id": "hip_left",
+   "label": "Left hip",
+   "group": "pelvis",
+   "sourceZRange": [
+    3,
+    139
+   ],
+   "voxelCount": 110139
+  },
+  {
+   "id": "hip_right",
+   "label": "Right hip",
+   "group": "pelvis",
+   "sourceZRange": [
+    1,
+    140
+   ],
+   "voxelCount": 111647
+  },
+  {
+   "id": "sacrum",
+   "label": "Sacrum",
+   "group": "pelvis",
+   "sourceZRange": [
+    28,
+    128
+   ],
+   "voxelCount": 55157
+  },
+  {
+   "id": "femur_left",
+   "label": "Left femur",
+   "group": "femurs",
+   "sourceZRange": [
+    0,
+    61
+   ],
+   "voxelCount": 48377
+  },
+  {
+   "id": "femur_right",
+   "label": "Right femur",
+   "group": "femurs",
+   "sourceZRange": [
+    0,
+    61
+   ],
+   "voxelCount": 50759
+  },
+  {
+   "id": "clavicula_left",
+   "label": "Left clavicle",
+   "group": "shoulder",
+   "sourceZRange": [
+    397,
+    429
+   ],
+   "voxelCount": 11160
+  },
+  {
+   "id": "clavicula_right",
+   "label": "Right clavicle",
+   "group": "shoulder",
+   "sourceZRange": [
+    399,
+    430
+   ],
+   "voxelCount": 9875
+  },
+  {
+   "id": "humerus_left",
+   "label": "Left humerus",
+   "group": "shoulder",
+   "sourceZRange": [
+    395,
+    430
+   ],
+   "voxelCount": 22066
+  },
+  {
+   "id": "humerus_right",
+   "label": "Right humerus",
+   "group": "shoulder",
+   "sourceZRange": [
+    403,
+    430
+   ],
+   "voxelCount": 16205
+  },
+  {
+   "id": "scapula_left",
+   "label": "Left scapula",
+   "group": "shoulder",
+   "sourceZRange": [
+    309,
+    430
+   ],
+   "voxelCount": 39190
+  },
+  {
+   "id": "scapula_right",
+   "label": "Right scapula",
+   "group": "shoulder",
+   "sourceZRange": [
+    318,
+    430
+   ],
+   "voxelCount": 36965
+  },
+  {
+   "id": "skull",
+   "label": "Skull",
+   "group": "skull",
+   "sourceZRange": [
+    18,
+    430
+   ],
+   "voxelCount": 75
+  },
+  {
+   "id": "gluteus_maximus_left",
+   "label": "Left gluteus maximus",
+   "group": "gluteal",
+   "sourceZRange": [
+    0,
+    118
+   ],
+   "voxelCount": 166095
+  },
+  {
+   "id": "gluteus_maximus_right",
+   "label": "Right gluteus maximus",
+   "group": "gluteal",
+   "sourceZRange": [
+    0,
+    121
+   ],
+   "voxelCount": 195133
+  },
+  {
+   "id": "gluteus_medius_left",
+   "label": "Left gluteus medius",
+   "group": "gluteal",
+   "sourceZRange": [
+    42,
+    132
+   ],
+   "voxelCount": 78099
+  },
+  {
+   "id": "gluteus_medius_right",
+   "label": "Right gluteus medius",
+   "group": "gluteal",
+   "sourceZRange": [
+    38,
+    134
+   ],
+   "voxelCount": 73799
+  },
+  {
+   "id": "gluteus_minimus_left",
+   "label": "Left gluteus minimus",
+   "group": "gluteal",
+   "sourceZRange": [
+    43,
+    100
+   ],
+   "voxelCount": 18428
+  },
+  {
+   "id": "gluteus_minimus_right",
+   "label": "Right gluteus minimus",
+   "group": "gluteal",
+   "sourceZRange": [
+    46,
+    105
+   ],
+   "voxelCount": 20127
+  },
+  {
+   "id": "iliopsoas_left",
+   "label": "Left iliopsoas",
+   "group": "iliopsoas",
+   "sourceZRange": [
+    25,
+    230
+   ],
+   "voxelCount": 110224
+  },
+  {
+   "id": "iliopsoas_right",
+   "label": "Right iliopsoas",
+   "group": "iliopsoas",
+   "sourceZRange": [
+    24,
+    229
+   ],
+   "voxelCount": 113485
+  },
+  {
+   "id": "autochthon_left",
+   "label": "Left autochthonous back muscle",
+   "group": "back_muscles",
+   "sourceZRange": [
+    91,
+    430
+   ],
+   "voxelCount": 167095
+  },
+  {
+   "id": "autochthon_right",
+   "label": "Right autochthonous back muscle",
+   "group": "back_muscles",
+   "sourceZRange": [
+    89,
+    430
+   ],
+   "voxelCount": 177245
+  }
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "sourceSlice": 0,
+   "zMm": -61.0,
+   "hu": "/assets/ct-s0011/frames/z000-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z000-labels.json",
+   "structures": [
+    "femur_left",
+    "femur_right",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right"
+   ]
+  },
+  {
+   "index": 1,
+   "sourceSlice": 8,
+   "zMm": -49.0,
+   "hu": "/assets/ct-s0011/frames/z008-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z008-labels.json",
+   "structures": [
+    "hip_left",
+    "hip_right",
+    "femur_left",
+    "femur_right",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right"
+   ]
+  },
+  {
+   "index": 2,
+   "sourceSlice": 16,
+   "zMm": -37.0,
+   "hu": "/assets/ct-s0011/frames/z016-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z016-labels.json",
+   "structures": [
+    "hip_left",
+    "hip_right",
+    "femur_left",
+    "femur_right",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right"
+   ]
+  },
+  {
+   "index": 3,
+   "sourceSlice": 24,
+   "zMm": -25.0,
+   "hu": "/assets/ct-s0011/frames/z024-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z024-labels.json",
+   "structures": [
+    "prostate",
+    "hip_left",
+    "hip_right",
+    "femur_left",
+    "femur_right",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 4,
+   "sourceSlice": 32,
+   "zMm": -13.0,
+   "hu": "/assets/ct-s0011/frames/z032-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z032-labels.json",
+   "structures": [
+    "prostate",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "femur_left",
+    "femur_right",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 5,
+   "sourceSlice": 40,
+   "zMm": -1.0,
+   "hu": "/assets/ct-s0011/frames/z040-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z040-labels.json",
+   "structures": [
+    "colon",
+    "urinary_bladder",
+    "prostate",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "femur_left",
+    "femur_right",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_right",
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 6,
+   "sourceSlice": 48,
+   "zMm": 11.0,
+   "hu": "/assets/ct-s0011/frames/z048-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z048-labels.json",
+   "structures": [
+    "colon",
+    "urinary_bladder",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "femur_left",
+    "femur_right",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_left",
+    "gluteus_minimus_right",
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 7,
+   "sourceSlice": 56,
+   "zMm": 23.0,
+   "hu": "/assets/ct-s0011/frames/z056-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z056-labels.json",
+   "structures": [
+    "colon",
+    "urinary_bladder",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "femur_left",
+    "femur_right",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_left",
+    "gluteus_minimus_right",
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 8,
+   "sourceSlice": 64,
+   "zMm": 35.0,
+   "hu": "/assets/ct-s0011/frames/z064-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z064-labels.json",
+   "structures": [
+    "colon",
+    "urinary_bladder",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_left",
+    "gluteus_minimus_right",
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 9,
+   "sourceSlice": 72,
+   "zMm": 47.0,
+   "hu": "/assets/ct-s0011/frames/z072-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z072-labels.json",
+   "structures": [
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_left",
+    "gluteus_minimus_right",
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 10,
+   "sourceSlice": 80,
+   "zMm": 59.0,
+   "hu": "/assets/ct-s0011/frames/z080-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z080-labels.json",
+   "structures": [
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_left",
+    "gluteus_minimus_right",
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 11,
+   "sourceSlice": 88,
+   "zMm": 71.0,
+   "hu": "/assets/ct-s0011/frames/z088-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z088-labels.json",
+   "structures": [
+    "small_bowel",
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_left",
+    "gluteus_minimus_right",
+    "iliopsoas_left",
+    "iliopsoas_right"
+   ]
+  },
+  {
+   "index": 12,
+   "sourceSlice": 96,
+   "zMm": 83.0,
+   "hu": "/assets/ct-s0011/frames/z096-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z096-labels.json",
+   "structures": [
+    "small_bowel",
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_left",
+    "gluteus_minimus_right",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 13,
+   "sourceSlice": 104,
+   "zMm": 95.0,
+   "hu": "/assets/ct-s0011/frames/z104-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z104-labels.json",
+   "structures": [
+    "vertebrae_S1",
+    "small_bowel",
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "spinal_cord",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "gluteus_minimus_right",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 14,
+   "sourceSlice": 112,
+   "zMm": 107.0,
+   "hu": "/assets/ct-s0011/frames/z112-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z112-labels.json",
+   "structures": [
+    "vertebrae_S1",
+    "small_bowel",
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "spinal_cord",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_maximus_left",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 15,
+   "sourceSlice": 120,
+   "zMm": 119.0,
+   "hu": "/assets/ct-s0011/frames/z120-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z120-labels.json",
+   "structures": [
+    "vertebrae_L5",
+    "small_bowel",
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "spinal_cord",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_maximus_right",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 16,
+   "sourceSlice": 128,
+   "zMm": 131.0,
+   "hu": "/assets/ct-s0011/frames/z128-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z128-labels.json",
+   "structures": [
+    "vertebrae_L5",
+    "small_bowel",
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "spinal_cord",
+    "hip_left",
+    "hip_right",
+    "sacrum",
+    "gluteus_medius_left",
+    "gluteus_medius_right",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 17,
+   "sourceSlice": 136,
+   "zMm": 143.0,
+   "hu": "/assets/ct-s0011/frames/z136-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z136-labels.json",
+   "structures": [
+    "vertebrae_L4",
+    "vertebrae_L5",
+    "small_bowel",
+    "colon",
+    "iliac_vena_left",
+    "iliac_vena_right",
+    "inferior_vena_cava",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "spinal_cord",
+    "hip_left",
+    "hip_right",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 18,
+   "sourceSlice": 144,
+   "zMm": 155.0,
+   "hu": "/assets/ct-s0011/frames/z144-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z144-labels.json",
+   "structures": [
+    "vertebrae_L4",
+    "vertebrae_L5",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "iliac_artery_left",
+    "iliac_artery_right",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 19,
+   "sourceSlice": 152,
+   "zMm": 167.0,
+   "hu": "/assets/ct-s0011/frames/z152-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z152-labels.json",
+   "structures": [
+    "aorta",
+    "vertebrae_L4",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 20,
+   "sourceSlice": 161,
+   "zMm": 180.5,
+   "hu": "/assets/ct-s0011/frames/z161-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z161-labels.json",
+   "structures": [
+    "liver",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L3",
+    "vertebrae_L4",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 21,
+   "sourceSlice": 164,
+   "zMm": 185.0,
+   "hu": "/assets/ct-s0011/frames/z164-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z164-labels.json",
+   "structures": [
+    "liver",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L3",
+    "vertebrae_L4",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 22,
+   "sourceSlice": 167,
+   "zMm": 189.5,
+   "hu": "/assets/ct-s0011/frames/z167-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z167-labels.json",
+   "structures": [
+    "liver",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L3",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 23,
+   "sourceSlice": 170,
+   "zMm": 194.0,
+   "hu": "/assets/ct-s0011/frames/z170-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z170-labels.json",
+   "structures": [
+    "liver",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L3",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 24,
+   "sourceSlice": 173,
+   "zMm": 198.5,
+   "hu": "/assets/ct-s0011/frames/z173-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z173-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L3",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 25,
+   "sourceSlice": 176,
+   "zMm": 203.0,
+   "hu": "/assets/ct-s0011/frames/z176-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z176-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L3",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 26,
+   "sourceSlice": 179,
+   "zMm": 207.5,
+   "hu": "/assets/ct-s0011/frames/z179-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z179-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L2",
+    "vertebrae_L3",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 27,
+   "sourceSlice": 182,
+   "zMm": 212.0,
+   "hu": "/assets/ct-s0011/frames/z182-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z182-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L2",
+    "vertebrae_L3",
+    "pancreas",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 28,
+   "sourceSlice": 185,
+   "zMm": 216.5,
+   "hu": "/assets/ct-s0011/frames/z185-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z185-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L2",
+    "vertebrae_L3",
+    "pancreas",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 29,
+   "sourceSlice": 188,
+   "zMm": 221.0,
+   "hu": "/assets/ct-s0011/frames/z188-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z188-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L2",
+    "vertebrae_L3",
+    "pancreas",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 30,
+   "sourceSlice": 191,
+   "zMm": 225.5,
+   "hu": "/assets/ct-s0011/frames/z191-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z191-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L2",
+    "pancreas",
+    "stomach",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 31,
+   "sourceSlice": 194,
+   "zMm": 230.0,
+   "hu": "/assets/ct-s0011/frames/z194-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z194-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L2",
+    "pancreas",
+    "stomach",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 32,
+   "sourceSlice": 197,
+   "zMm": 234.5,
+   "hu": "/assets/ct-s0011/frames/z197-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z197-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L2",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_11",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 33,
+   "sourceSlice": 200,
+   "zMm": 239.0,
+   "hu": "/assets/ct-s0011/frames/z200-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z200-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L2",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_11",
+    "rib_right_11",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 34,
+   "sourceSlice": 203,
+   "zMm": 243.5,
+   "hu": "/assets/ct-s0011/frames/z203-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z203-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L1",
+    "vertebrae_L2",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 35,
+   "sourceSlice": 206,
+   "zMm": 248.0,
+   "hu": "/assets/ct-s0011/frames/z206-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z206-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L1",
+    "vertebrae_L2",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 36,
+   "sourceSlice": 209,
+   "zMm": 252.5,
+   "hu": "/assets/ct-s0011/frames/z209-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z209-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L1",
+    "vertebrae_L2",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 37,
+   "sourceSlice": 212,
+   "zMm": 257.0,
+   "hu": "/assets/ct-s0011/frames/z212-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z212-labels.json",
+   "structures": [
+    "liver",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L1",
+    "vertebrae_L2",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 38,
+   "sourceSlice": 215,
+   "zMm": 261.5,
+   "hu": "/assets/ct-s0011/frames/z215-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z215-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L1",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "adrenal_gland_left",
+    "adrenal_gland_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 39,
+   "sourceSlice": 218,
+   "zMm": 266.0,
+   "hu": "/assets/ct-s0011/frames/z218-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z218-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L1",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "adrenal_gland_left",
+    "adrenal_gland_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 40,
+   "sourceSlice": 221,
+   "zMm": 270.5,
+   "hu": "/assets/ct-s0011/frames/z221-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z221-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "kidney_right",
+    "aorta",
+    "vertebrae_L1",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "small_bowel",
+    "colon",
+    "adrenal_gland_left",
+    "adrenal_gland_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 41,
+   "sourceSlice": 224,
+   "zMm": 275.0,
+   "hu": "/assets/ct-s0011/frames/z224-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z224-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "aorta",
+    "lung_lower_lobe_right",
+    "vertebrae_L1",
+    "pancreas",
+    "stomach",
+    "gallbladder",
+    "duodenum",
+    "colon",
+    "adrenal_gland_left",
+    "adrenal_gland_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 42,
+   "sourceSlice": 227,
+   "zMm": 279.5,
+   "hu": "/assets/ct-s0011/frames/z227-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z227-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "aorta",
+    "lung_lower_lobe_right",
+    "vertebrae_L1",
+    "pancreas",
+    "stomach",
+    "colon",
+    "adrenal_gland_left",
+    "adrenal_gland_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "iliopsoas_left",
+    "iliopsoas_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 43,
+   "sourceSlice": 230,
+   "zMm": 284.0,
+   "hu": "/assets/ct-s0011/frames/z230-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z230-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "aorta",
+    "lung_lower_lobe_right",
+    "vertebrae_L1",
+    "vertebrae_T12",
+    "pancreas",
+    "stomach",
+    "colon",
+    "adrenal_gland_left",
+    "adrenal_gland_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "rib_right_9",
+    "iliopsoas_left",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 44,
+   "sourceSlice": 233,
+   "zMm": 288.5,
+   "hu": "/assets/ct-s0011/frames/z233-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z233-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "aorta",
+    "lung_lower_lobe_right",
+    "vertebrae_L1",
+    "vertebrae_T12",
+    "pancreas",
+    "stomach",
+    "colon",
+    "adrenal_gland_left",
+    "adrenal_gland_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 45,
+   "sourceSlice": 236,
+   "zMm": 293.0,
+   "hu": "/assets/ct-s0011/frames/z236-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z236-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_L1",
+    "vertebrae_T12",
+    "pancreas",
+    "stomach",
+    "colon",
+    "adrenal_gland_left",
+    "adrenal_gland_right",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 46,
+   "sourceSlice": 239,
+   "zMm": 297.5,
+   "hu": "/assets/ct-s0011/frames/z239-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z239-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_T12",
+    "pancreas",
+    "stomach",
+    "colon",
+    "adrenal_gland_left",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 47,
+   "sourceSlice": 242,
+   "zMm": 302.0,
+   "hu": "/assets/ct-s0011/frames/z242-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z242-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "kidney_left",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_T12",
+    "stomach",
+    "colon",
+    "adrenal_gland_left",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_12",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 48,
+   "sourceSlice": 245,
+   "zMm": 306.5,
+   "hu": "/assets/ct-s0011/frames/z245-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z245-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_T12",
+    "stomach",
+    "colon",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_12",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 49,
+   "sourceSlice": 248,
+   "zMm": 311.0,
+   "hu": "/assets/ct-s0011/frames/z248-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z248-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_T12",
+    "stomach",
+    "colon",
+    "inferior_vena_cava",
+    "portal_vein_and_splenic_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 50,
+   "sourceSlice": 251,
+   "zMm": 315.5,
+   "hu": "/assets/ct-s0011/frames/z251-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z251-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_T11",
+    "vertebrae_T12",
+    "stomach",
+    "colon",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 51,
+   "sourceSlice": 254,
+   "zMm": 320.0,
+   "hu": "/assets/ct-s0011/frames/z254-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z254-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_T11",
+    "vertebrae_T12",
+    "stomach",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 52,
+   "sourceSlice": 257,
+   "zMm": 324.5,
+   "hu": "/assets/ct-s0011/frames/z257-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z257-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_T11",
+    "vertebrae_T12",
+    "stomach",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 53,
+   "sourceSlice": 260,
+   "zMm": 329.0,
+   "hu": "/assets/ct-s0011/frames/z260-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z260-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "vertebrae_T11",
+    "stomach",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 54,
+   "sourceSlice": 263,
+   "zMm": 333.5,
+   "hu": "/assets/ct-s0011/frames/z263-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z263-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "vertebrae_T11",
+    "stomach",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 55,
+   "sourceSlice": 266,
+   "zMm": 338.0,
+   "hu": "/assets/ct-s0011/frames/z266-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z266-labels.json",
+   "structures": [
+    "liver",
+    "spleen",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "vertebrae_T10",
+    "vertebrae_T11",
+    "stomach",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_11",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 56,
+   "sourceSlice": 269,
+   "zMm": 342.5,
+   "hu": "/assets/ct-s0011/frames/z269-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z269-labels.json",
+   "structures": [
+    "liver",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "vertebrae_T10",
+    "vertebrae_T11",
+    "stomach",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 57,
+   "sourceSlice": 272,
+   "zMm": 347.0,
+   "hu": "/assets/ct-s0011/frames/z272-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z272-labels.json",
+   "structures": [
+    "liver",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "vertebrae_T10",
+    "vertebrae_T11",
+    "stomach",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_11",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 58,
+   "sourceSlice": 275,
+   "zMm": 351.5,
+   "hu": "/assets/ct-s0011/frames/z275-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z275-labels.json",
+   "structures": [
+    "liver",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "vertebrae_T10",
+    "vertebrae_T11",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 59,
+   "sourceSlice": 278,
+   "zMm": 356.0,
+   "hu": "/assets/ct-s0011/frames/z278-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z278-labels.json",
+   "structures": [
+    "liver",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "vertebrae_T10",
+    "vertebrae_T11",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 60,
+   "sourceSlice": 281,
+   "zMm": 360.5,
+   "hu": "/assets/ct-s0011/frames/z281-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z281-labels.json",
+   "structures": [
+    "liver",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T10",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 61,
+   "sourceSlice": 284,
+   "zMm": 365.0,
+   "hu": "/assets/ct-s0011/frames/z284-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z284-labels.json",
+   "structures": [
+    "liver",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T10",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 62,
+   "sourceSlice": 287,
+   "zMm": 369.5,
+   "hu": "/assets/ct-s0011/frames/z287-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z287-labels.json",
+   "structures": [
+    "liver",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T10",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 63,
+   "sourceSlice": 290,
+   "zMm": 374.0,
+   "hu": "/assets/ct-s0011/frames/z290-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z290-labels.json",
+   "structures": [
+    "liver",
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T10",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 64,
+   "sourceSlice": 293,
+   "zMm": 378.5,
+   "hu": "/assets/ct-s0011/frames/z293-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z293-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T10",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_10",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 65,
+   "sourceSlice": 296,
+   "zMm": 383.0,
+   "hu": "/assets/ct-s0011/frames/z296-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z296-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T10",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_10",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 66,
+   "sourceSlice": 299,
+   "zMm": 387.5,
+   "hu": "/assets/ct-s0011/frames/z299-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z299-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T10",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "sternum",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 67,
+   "sourceSlice": 302,
+   "zMm": 392.0,
+   "hu": "/assets/ct-s0011/frames/z302-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z302-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "sternum",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 68,
+   "sourceSlice": 305,
+   "zMm": 396.5,
+   "hu": "/assets/ct-s0011/frames/z305-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z305-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "sternum",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 69,
+   "sourceSlice": 308,
+   "zMm": 401.0,
+   "hu": "/assets/ct-s0011/frames/z308-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z308-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "inferior_vena_cava",
+    "pulmonary_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "sternum",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 70,
+   "sourceSlice": 311,
+   "zMm": 405.5,
+   "hu": "/assets/ct-s0011/frames/z311-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z311-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "pulmonary_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_left_9",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "sternum",
+    "scapula_left",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 71,
+   "sourceSlice": 314,
+   "zMm": 410.0,
+   "hu": "/assets/ct-s0011/frames/z314-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z314-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "pulmonary_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "rib_right_9",
+    "sternum",
+    "scapula_left",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 72,
+   "sourceSlice": 317,
+   "zMm": 414.5,
+   "hu": "/assets/ct-s0011/frames/z317-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z317-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "vertebrae_T9",
+    "esophagus",
+    "pulmonary_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "sternum",
+    "scapula_left",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 73,
+   "sourceSlice": 320,
+   "zMm": 419.0,
+   "hu": "/assets/ct-s0011/frames/z320-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z320-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "esophagus",
+    "pulmonary_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 74,
+   "sourceSlice": 323,
+   "zMm": 423.5,
+   "hu": "/assets/ct-s0011/frames/z323-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z323-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "esophagus",
+    "pulmonary_vein",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 75,
+   "sourceSlice": 326,
+   "zMm": 428.0,
+   "hu": "/assets/ct-s0011/frames/z326-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z326-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "esophagus",
+    "pulmonary_vein",
+    "atrial_appendage_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 76,
+   "sourceSlice": 329,
+   "zMm": 432.5,
+   "hu": "/assets/ct-s0011/frames/z329-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z329-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "heart",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "esophagus",
+    "pulmonary_vein",
+    "atrial_appendage_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 77,
+   "sourceSlice": 332,
+   "zMm": 437.0,
+   "hu": "/assets/ct-s0011/frames/z332-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z332-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "esophagus",
+    "pulmonary_vein",
+    "superior_vena_cava",
+    "atrial_appendage_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_left_8",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "rib_right_8",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 78,
+   "sourceSlice": 335,
+   "zMm": 441.5,
+   "hu": "/assets/ct-s0011/frames/z335-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z335-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "vertebrae_T8",
+    "esophagus",
+    "pulmonary_vein",
+    "superior_vena_cava",
+    "atrial_appendage_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 79,
+   "sourceSlice": 338,
+   "zMm": 446.0,
+   "hu": "/assets/ct-s0011/frames/z338-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z338-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "esophagus",
+    "pulmonary_vein",
+    "superior_vena_cava",
+    "atrial_appendage_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 80,
+   "sourceSlice": 341,
+   "zMm": 450.5,
+   "hu": "/assets/ct-s0011/frames/z341-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z341-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "esophagus",
+    "trachea",
+    "pulmonary_vein",
+    "superior_vena_cava",
+    "atrial_appendage_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 81,
+   "sourceSlice": 344,
+   "zMm": 455.0,
+   "hu": "/assets/ct-s0011/frames/z344-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z344-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "esophagus",
+    "trachea",
+    "pulmonary_vein",
+    "superior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 82,
+   "sourceSlice": 347,
+   "zMm": 459.5,
+   "hu": "/assets/ct-s0011/frames/z347-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z347-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T5",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "esophagus",
+    "trachea",
+    "superior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 83,
+   "sourceSlice": 350,
+   "zMm": 464.0,
+   "hu": "/assets/ct-s0011/frames/z350-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z350-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T5",
+    "vertebrae_T6",
+    "vertebrae_T7",
+    "esophagus",
+    "trachea",
+    "superior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_left_7",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "rib_right_7",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 84,
+   "sourceSlice": 353,
+   "zMm": 468.5,
+   "hu": "/assets/ct-s0011/frames/z353-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z353-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T5",
+    "vertebrae_T6",
+    "esophagus",
+    "trachea",
+    "superior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_3",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 85,
+   "sourceSlice": 356,
+   "zMm": 473.0,
+   "hu": "/assets/ct-s0011/frames/z356-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z356-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T5",
+    "vertebrae_T6",
+    "esophagus",
+    "trachea",
+    "superior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_3",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 86,
+   "sourceSlice": 359,
+   "zMm": 477.5,
+   "hu": "/assets/ct-s0011/frames/z359-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z359-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "heart",
+    "vertebrae_T5",
+    "vertebrae_T6",
+    "esophagus",
+    "trachea",
+    "superior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_3",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_right_3",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 87,
+   "sourceSlice": 366,
+   "zMm": 488.0,
+   "hu": "/assets/ct-s0011/frames/z366-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z366-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_lower_lobe_right",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "vertebrae_T4",
+    "vertebrae_T5",
+    "esophagus",
+    "trachea",
+    "superior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_3",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_left_6",
+    "rib_right_3",
+    "rib_right_4",
+    "rib_right_5",
+    "rib_right_6",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 88,
+   "sourceSlice": 374,
+   "zMm": 500.0,
+   "hu": "/assets/ct-s0011/frames/z374-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z374-labels.json",
+   "structures": [
+    "aorta",
+    "lung_lower_lobe_left",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "vertebrae_T4",
+    "vertebrae_T5",
+    "esophagus",
+    "trachea",
+    "brachiocephalic_vein_left",
+    "superior_vena_cava",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_3",
+    "rib_left_4",
+    "rib_left_5",
+    "rib_right_3",
+    "rib_right_4",
+    "rib_right_5",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 89,
+   "sourceSlice": 382,
+   "zMm": 512.0,
+   "hu": "/assets/ct-s0011/frames/z382-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z382-labels.json",
+   "structures": [
+    "aorta",
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "vertebrae_T4",
+    "vertebrae_T5",
+    "esophagus",
+    "trachea",
+    "brachiocephalic_vein_left",
+    "brachiocephalic_vein_right",
+    "brachiocephalic_trunk",
+    "common_carotid_artery_left",
+    "subclavian_artery_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_2",
+    "rib_left_3",
+    "rib_left_4",
+    "rib_right_2",
+    "rib_right_3",
+    "rib_right_4",
+    "rib_right_5",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 90,
+   "sourceSlice": 390,
+   "zMm": 524.0,
+   "hu": "/assets/ct-s0011/frames/z390-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z390-labels.json",
+   "structures": [
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "vertebrae_T3",
+    "vertebrae_T4",
+    "esophagus",
+    "trachea",
+    "brachiocephalic_vein_left",
+    "brachiocephalic_vein_right",
+    "brachiocephalic_trunk",
+    "common_carotid_artery_left",
+    "subclavian_artery_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_1",
+    "rib_left_2",
+    "rib_left_3",
+    "rib_left_4",
+    "rib_right_2",
+    "rib_right_3",
+    "rib_right_4",
+    "sternum",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 91,
+   "sourceSlice": 398,
+   "zMm": 536.0,
+   "hu": "/assets/ct-s0011/frames/z398-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z398-labels.json",
+   "structures": [
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "vertebrae_T3",
+    "vertebrae_T4",
+    "esophagus",
+    "trachea",
+    "brachiocephalic_vein_left",
+    "brachiocephalic_vein_right",
+    "brachiocephalic_trunk",
+    "common_carotid_artery_left",
+    "subclavian_artery_left",
+    "spinal_cord",
+    "costal_cartilages",
+    "rib_left_1",
+    "rib_left_2",
+    "rib_left_3",
+    "rib_right_1",
+    "rib_right_2",
+    "rib_right_3",
+    "sternum",
+    "clavicula_left",
+    "humerus_left",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 92,
+   "sourceSlice": 406,
+   "zMm": 548.0,
+   "hu": "/assets/ct-s0011/frames/z406-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z406-labels.json",
+   "structures": [
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "vertebrae_T2",
+    "vertebrae_T3",
+    "esophagus",
+    "trachea",
+    "brachiocephalic_vein_left",
+    "brachiocephalic_vein_right",
+    "brachiocephalic_trunk",
+    "common_carotid_artery_left",
+    "subclavian_artery_left",
+    "subclavian_artery_right",
+    "spinal_cord",
+    "rib_left_1",
+    "rib_left_2",
+    "rib_left_3",
+    "rib_right_1",
+    "rib_right_2",
+    "rib_right_3",
+    "clavicula_left",
+    "clavicula_right",
+    "humerus_left",
+    "humerus_right",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 93,
+   "sourceSlice": 414,
+   "zMm": 560.0,
+   "hu": "/assets/ct-s0011/frames/z414-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z414-labels.json",
+   "structures": [
+    "lung_upper_lobe_left",
+    "lung_upper_lobe_right",
+    "vertebrae_T2",
+    "vertebrae_T3",
+    "esophagus",
+    "trachea",
+    "thyroid_gland",
+    "common_carotid_artery_left",
+    "common_carotid_artery_right",
+    "subclavian_artery_left",
+    "subclavian_artery_right",
+    "spinal_cord",
+    "rib_left_1",
+    "rib_left_2",
+    "rib_right_1",
+    "rib_right_2",
+    "clavicula_left",
+    "clavicula_right",
+    "humerus_left",
+    "humerus_right",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 94,
+   "sourceSlice": 422,
+   "zMm": 572.0,
+   "hu": "/assets/ct-s0011/frames/z422-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z422-labels.json",
+   "structures": [
+    "lung_upper_lobe_right",
+    "vertebrae_T1",
+    "vertebrae_T2",
+    "esophagus",
+    "trachea",
+    "thyroid_gland",
+    "common_carotid_artery_left",
+    "common_carotid_artery_right",
+    "subclavian_artery_right",
+    "spinal_cord",
+    "rib_left_1",
+    "rib_left_2",
+    "rib_right_1",
+    "rib_right_2",
+    "clavicula_left",
+    "clavicula_right",
+    "humerus_left",
+    "humerus_right",
+    "scapula_left",
+    "scapula_right",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  },
+  {
+   "index": 95,
+   "sourceSlice": 430,
+   "zMm": 584.0,
+   "hu": "/assets/ct-s0011/frames/z430-hu.bin",
+   "labels": "/assets/ct-s0011/frames/z430-labels.json",
+   "structures": [
+    "vertebrae_C7",
+    "vertebrae_T1",
+    "thyroid_gland",
+    "common_carotid_artery_left",
+    "common_carotid_artery_right",
+    "spinal_cord",
+    "rib_left_1",
+    "rib_right_1",
+    "clavicula_right",
+    "humerus_left",
+    "humerus_right",
+    "scapula_left",
+    "scapula_right",
+    "skull",
+    "autochthon_left",
+    "autochthon_right"
+   ]
+  }
+ ]
+}
