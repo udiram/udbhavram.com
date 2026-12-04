@@ -242,7 +242,7 @@ export default function RealCtViewer() {
 
             <div className="ct-canvas" data-slice={slice} data-source-slice={frame.sourceSlice} data-preset={presetId} data-window={`${windowWidth}/${windowLevel}`} data-organs={visibleGroups.join(' ')} data-loading={ready ? 'false' : 'true'}>
               <div className="ct-image-stage" style={{ aspectRatio: `${crop.w} / ${crop.h}` }} onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={event => { endDrag(); if (event.pointerType === 'touch') setProbe(null) }} onPointerCancel={() => { endDrag(); setProbe(null) }} onPointerLeave={() => { if (!drag.current) setProbe(null) }}>
-                <img className="ct-preview" src={display.preview} width={crop.w} height={crop.h} draggable={false} loading="lazy" decoding="async" alt="" hidden={hu !== null} />
+                <img className="ct-preview" src={display.preview} width={crop.w} height={crop.h} draggable={false} loading="eager" fetchPriority="high" decoding="async" alt="" hidden={hu !== null} />
                 <canvas
                   ref={canvas}
                   width={crop.w}

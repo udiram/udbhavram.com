@@ -33,6 +33,7 @@ import SheppLoganPhantom from './SheppLoganPhantom'
 import HomeSoftware from './HomeSoftware'
 import HomeScout from './HomeScout'
 import OnMyDesk from './OnMyDesk'
+import { shortcutKeys } from './shortcut'
 import './App.css'
 import './Details.css'
 import './Home.css'
@@ -181,7 +182,7 @@ function Header({
           ))}
         </nav>
         <div className="header-actions">
-          <button className="search-trigger" type="button" ref={searchButton} aria-label="Search site" aria-haspopup="dialog" onClick={() => { setOpen(false); setSearchOpen(true) }}><MagnifyingGlass /><span>Search</span><kbd>⌘K</kbd></button>
+          <button className="search-trigger" type="button" ref={searchButton} aria-label="Search site" aria-haspopup="dialog" onClick={() => { setOpen(false); setSearchOpen(true) }}><MagnifyingGlass /><span>Search</span><kbd aria-hidden="true">{shortcutKeys().join(shortcutKeys()[0] === '⌘' ? '' : ' ')}</kbd></button>
           <a className="reading-list-link" href="/reading-list" aria-label={`Saved reading list with ${readingListIds.length} ${readingListIds.length === 1 ? 'item' : 'items'}`}><BookmarkSimple /><span className="reading-list-label">Saved</span>{readingListIds.length > 0 && <b>{readingListIds.length}</b>}</a>
           <button
             className="icon-button theme-toggle"

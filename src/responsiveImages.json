@@ -1,0 +1,163 @@
+{
+  "/assets/optimized/aapm-2025-tg263-poster.webp": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      160,
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/optimized/uab-presentation.webp": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      160,
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/software/aapm-2026-explorer-live.webp": {
+    "width": 1440,
+    "height": 1080,
+    "widths": [
+      160
+    ]
+  },
+  "/assets/software/ct-forge-live.webp": {
+    "width": 1440,
+    "height": 922,
+    "widths": [
+      160
+    ]
+  },
+  "/assets/software/medphysbench-reference.webp": {
+    "width": 1440,
+    "height": 960,
+    "widths": [
+      160
+    ]
+  },
+  "/assets/software/onscout-live.webp": {
+    "width": 1440,
+    "height": 2451,
+    "widths": [
+      160
+    ]
+  },
+  "/assets/software/protocoliq-reviewed-demo.webp": {
+    "width": 1440,
+    "height": 960,
+    "widths": [
+      160
+    ]
+  },
+  "/assets/software/rsna-explorer-live.webp": {
+    "width": 1440,
+    "height": 1000,
+    "widths": [
+      160
+    ]
+  },
+  "/assets/software/scout/scout-hero-light-1440.webp": {
+    "width": 1608,
+    "height": 1900,
+    "widths": [
+      160
+    ]
+  },
+  "/assets/software/voxelweave-prepare.webp": {
+    "width": 1440,
+    "height": 960,
+    "widths": [
+      160
+    ]
+  },
+  "/assets/sourced/aapm-2025-lung-6x10x-poster.webp": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      160,
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/sourced/aapm-2026-adaptive-poster.jpg": {
+    "width": 1584,
+    "height": 1224,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/sourced/astro-2026-contouring-uncertainty-poster.webp": {
+    "width": 4096,
+    "height": 2304,
+    "widths": [
+      160,
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/sourced/brain-followup-published-figure-5.jpg": {
+    "width": 1800,
+    "height": 600,
+    "widths": [
+      160,
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/sourced/mcmaster-uab-scholar.png": {
+    "width": 1470,
+    "height": 870,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/sourced/organ-segmentation-figure-2.jpg": {
+    "width": 1733,
+    "height": 2100,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "/assets/sourced/organ-segmentation-figure-3.jpg": {
+    "width": 1650,
+    "height": 1477,
+    "widths": [
+      160,
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/sourced/organ-segmentation-figure-4.jpg": {
+    "width": 1650,
+    "height": 1341,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/assets/sourced/radkev-figure-5-comparison.png": {
+    "width": 2125,
+    "height": 1511,
+    "widths": [
+      160,
+      400,
+      800,
+      1200
+    ]
+  }
+}

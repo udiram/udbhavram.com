@@ -36,6 +36,7 @@ try {
   assert.equal(await page.getByRole('button', { name: 'Search site' }).evaluate(element => element === document.activeElement), true)
   assert.equal(await page.locator('main').getAttribute('inert'), null)
   await page.goto(`${base}/archive`)
+  await page.getByRole('button', { name: `Show all ${registry.length}` }).click()
   const saveIds = await page.locator('.archive-card [data-save-id]').evaluateAll(elements => elements.map(element => element.dataset.saveId))
   assert.equal(saveIds.length, registry.length)
   assert.deepEqual([...saveIds].sort(), registry.map(item => item.id).sort())

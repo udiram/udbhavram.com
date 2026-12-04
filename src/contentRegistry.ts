@@ -220,3 +220,7 @@ export const starterContentIds = [
   'software:rsna-explorer',
   'media:video:video-GNboj6JfDeI',
 ]
+
+const titleCounts = publicContentRegistry.reduce((counts, item) => counts.set(item.title, (counts.get(item.title) ?? 0) + 1), new Map<string, number>())
+/** Item title, with kind and meta appended when another public item shares the title. */
+export const distinctTitle = (item: PublicContentItem) => (titleCounts.get(item.title) ?? 0) > 1 ? `${item.title} (${item.kind.toLowerCase()}, ${item.meta})` : item.title
