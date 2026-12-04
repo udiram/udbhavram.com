@@ -38,7 +38,13 @@ try {
       body: getComputedStyle(document.body).backgroundColor,
       meta: document.querySelector('meta[name="theme-color"]').content,
       saveLabels: [...document.querySelectorAll('.save-button')].map(button => button.getAttribute('aria-label')),
+      saveBoxes: [...document.querySelectorAll('.save-button')].filter(button => button.getClientRects().length).map(button => ({ compact: button.classList.contains('is-compact'), saved: button.classList.contains('is-saved'), height: button.getBoundingClientRect().height, border: getComputedStyle(button).borderTopColor })),
     }))
+    if (viewport.width === 390) {
+      assert.ok(state.saveBoxes.every(box => box.height >= 40), `${label}: save buttons are at least 40px tall`)
+      if (route === '/archive') assert.ok(state.saveBoxes.some(box => box.compact), `${label}: compact save buttons are covered`)
+    }
+    if (theme === 'light') assert.ok(state.saveBoxes.filter(box => !box.saved).every(box => box.border === 'rgb(148, 163, 153)'), `${label}: save buttons use --control-line`)
     assert.equal(state.overflow, 0, `${label}: no horizontal overflow`)
     assert.equal(state.html, paper[theme], `${label}: html background`)
     assert.equal(state.body, state.html, `${label}: html matches body`)
