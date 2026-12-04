@@ -15,12 +15,14 @@
 :root {
   font-family: var(--sans);
   color: #202b25;
-  background: #fafbf9;
+  background: var(--bg);
   font-synthesis: none;
   /* Fractional glyph advances: hinted whole-pixel advances split and fuse words in Manrope. */
   text-rendering: geometricPrecision;
   -webkit-font-smoothing: antialiased;
   --paper: #fafbf9;
+  --bg: #fafbf9;
+  --control-line: #94a399;
   --ink: #202b25;
   --green: #244c40;
   --rust: #9d4c32;
@@ -39,11 +41,13 @@
 }
 :root[data-theme='dark'] {
   --paper: #19251f;
+  --bg: #19251f;
+  --control-line: #4c5e54;
   --ink: #ecece1;
   --green: #b2d3be;
   --rust: #e4a184;
   --muted: #bdc5bc;
-  --line: #4c5e51;
+  --line: #4c5e54;
   --tint: #202e26;
   --surface: #1d2a23;
   --plate: #223029;
@@ -53,6 +57,7 @@
   box-sizing: border-box;
 }
 html {
+  background-color: var(--bg);
   scroll-behavior: smooth;
   scroll-padding-top: 110px;
 }
@@ -1229,3 +1234,34 @@ details[open] > summary > svg {
 @media (max-width: 600px) {
   .scout-shot-frame { padding: 6px; }
 }
+
+/* Search dialog: active option for arrow-key navigation */
+.global-search-results article.is-active > a { outline: 2px solid var(--green); outline-offset: 2px; }
+.global-search-results article.is-active strong { color: var(--green); }
+
+/* Interactive controls use the stronger border token */
+.save-button, .archive-search-wrap, .global-search-input, .archive-display-controls select, .archive-display-controls button, .archive-filter-trigger, .archive-reset, .ct-organ, .search-categories button { border-color: var(--control-line); }
+.save-button.is-saved, .archive-display-controls button.is-active { border-color: var(--green); }
+
+/* Shortcut chips mean nothing without a keyboard */
+@media (hover: none), (pointer: coarse) {
+  .search-trigger kbd, .global-search-input kbd, .search-shortcut-hint, .figure-lightbox-close kbd, .archive-search-wrap kbd { display: none; }
+}
+
+/* Touch targets */
+@media (max-width: 640px) {
+  label.ct-organ, .save-button, .save-button.is-compact, summary, .archive-permalink, a.source-link { min-height: 40px; }
+  .save-button, .archive-permalink, a.source-link { display: inline-flex; align-items: center; }
+  .slice-control, .ct-opacity, .ct-window-controls label, .phantom-slider { padding-block: 6px; min-height: 44px; }
+}
+
+/* Dark mode: light screenshots and figures sit in a recessed matte instead of glowing */
+:root[data-theme='dark'] :is(.software-preview img, .ct-forge-story figure > img, .home-software-image img, .page-photo.research-art img, .material-preview img, img.archive-thumb, .pub-plate) {
+  border: 1px solid rgba(255, 255, 255, .12);
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, .45);
+}
+:root[data-theme='dark'] :is(.software-preview img, .ct-forge-story figure > img, .home-software-image img, .page-photo.research-art img, .material-preview img, img.archive-thumb, .pub-plate img) {
+  filter: brightness(.92) contrast(1.03);
+}
+:root[data-theme='dark'] :is(.software-preview img, .ct-forge-story figure > img, .home-software-image img, .page-photo.research-art img) { padding: 6px; background: #0f1813; }
+:root[data-theme='dark'] img.archive-thumb { padding: 3px; background: #0f1813; }

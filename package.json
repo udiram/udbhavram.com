@@ -13,6 +13,7 @@
     "test:audit": "node scripts/test-audit-site.mjs",
     "test:server": "node scripts/test-server.mjs",
     "lint": "eslint .",
+    "test": "node scripts/run-tests.mjs",
     "preview": "vite preview",
     "start": "node server.mjs",
     "test:pages": "node scripts/test-pages.mjs",
@@ -27,7 +28,8 @@
     "test:visuals": "node scripts/test-route-visuals.mjs",
     "test:discovery": "node scripts/test-discovery.mjs",
     "test:curation": "node scripts/test-curation-archive.mjs",
-    "test:phantom": "node scripts/test-shepp-logan.mjs"
+    "test:phantom": "node scripts/test-shepp-logan.mjs",
+    "test:uiux": "node scripts/test-uiux-audit.mjs"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

@@ -1,6 +1,7 @@
 import bibliography from './bibliography.json'
 import media from './mediaContent.json'
 import { presentations } from './presentationData'
+import { intrinsicSize, responsiveSources } from './responsiveImage'
 
 type ResearchMaterialKind = 'paper' | 'preprint' | 'poster' | 'talk' | 'recording' | 'code'
 type MaterialLink = { label: string; href: string }
@@ -84,13 +85,19 @@ export function ResearchMaterialActions({ slug }: { slug: string }) {
   </div>
 }
 
+function MaterialPreviewImage({ src, alt }: { src: string; alt: string }) {
+  const size = intrinsicSize(src)
+  const sources = responsiveSources(src, [400])
+  return <picture>{sources && <source type="image/avif" srcSet={sources.avif} sizes="220px" />}{sources && <source type="image/webp" srcSet={sources.webp} sizes="220px" />}<img src={src} alt={alt} width={size?.width} height={size?.height} loading="lazy" decoding="async" /></picture>
+}
+
 export function ResearchMaterialShelf({ slug }: { slug: string }) {
   const materials = materialsFor(slug)
   if (!materials.length) return null
   return <section className="wrap research-material-shelf" aria-labelledby={`materials-${slug}`}>
     <div className="research-material-heading"><span className="meta">One study, every public artifact</span><h2 id={`materials-${slug}`}>Read it. See it. Watch it.</h2><p>Paper, event version, recording, and code links are kept distinct. A missing file is not represented as available.</p></div>
     <div className="research-material-grid">{materials.map(material => <article key={material.id} className={`research-material-card material-${material.kind}`}>
-      {material.preview && <a className="material-preview" href={preferredLink(material)?.href}><img src={material.preview.src} alt={material.preview.alt} loading="lazy" /></a>}
+      {material.preview && <a className="material-preview" href={preferredLink(material)?.href}><MaterialPreviewImage src={material.preview.src} alt={material.preview.alt} /></a>}
       <div><span className="meta">{materialLabels[material.kind]} · {material.status}</span><h3>{material.title}</h3><p>{material.meta}</p><div className="material-links">{material.links.length ? material.links.map(link => <a key={link.href} href={link.href}>{link.label}</a>) : <span>Public artifact not located</span>}</div></div>
     </article>)}</div>
   </section>
