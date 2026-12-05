@@ -1,4 +1,4 @@
-import inventory from './presentations.json'
+import { events } from './presentations.json'
 import type { Presentation } from './presentationTypes'
 
 const legacyIds = ['cap-2021-gel-electrophoresis','cap-2022-kidney-ar','cumpc-2022-abdominal-segmentation','phunc-2023-abdominal-segmentation','aapm-2023-5933','cupc-2023-dose-delivery','comp-2024-s3-ethos','comp-2024-workshop-tg263','aapm-2024-12166','aapm-2024-10372','aapm-2025-20105','spscon-2025-poster21-ethos']
@@ -9,7 +9,7 @@ export function presentationDate(value: string): string {
   if (/^\d{4}-\d{2}$/.test(value)) return new Date(`${value}-01T12:00:00Z`).toLocaleDateString('en-US', { month:'long', year:'numeric', timeZone:'UTC' })
   return value
 }
-export const presentations: Presentation[] = inventory.events.map(p => ({
+export const presentations: Presentation[] = events.map(p => ({
   id:p.id, title:p.title, date:presentationDate(p.date), sortDate:p.date.match(/\d{4}(?:-\d{2})?(?:-\d{2})?/)?.[0] ?? '', year:Number(p.date.match(/\d{4}/)?.[0]), venue:p.event, location:p.location,
   format:p.type, role:p.role, presenter:p.presenter, status:p.status,
   programCode:typeof p.programCode==='string'?p.programCode:p.programCode?`Session ${p.programCode.session}`:undefined,

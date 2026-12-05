@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Play, X } from '@phosphor-icons/react'
-import telemetryJson from './lapTelemetry.json'
+import { Play, X } from './icons'
+import { source, laps, registration, samples } from './lapTelemetry.json'
 
 type PlayerState = -1 | 0 | 1 | 2 | 3 | 5
 type YTPlayer = { destroy: () => void; getCurrentTime: () => number; seekTo: (time: number, allowSeekAhead: boolean) => void }
@@ -40,7 +40,7 @@ function loadYouTubeApi() {
   return apiPromise
 }
 
-const telemetry = telemetryJson as { source: { duration: number; sampleStep: number; analysisSource: string }; laps: { lap: number; start: number; end: number | null; duration: number | null; kind: string }[]; registration: Registration[]; samples: TelemetrySample[] }
+const telemetry = { source, laps, registration, samples } as { source: { duration: number; sampleStep: number; analysisSource: string }; laps: { lap: number; start: number; end: number | null; duration: number | null; kind: string }[]; registration: Registration[]; samples: TelemetrySample[] }
 const duration = telemetry.source.duration
 const trackPath = 'M334.9 277.9 L326.3 283.2 L318.1 288.2 L309.8 293.1 L301.2 297.7 L292.3 301.6 L283.1 304.4 L273.2 305.0 L263.6 302.8 L255.1 298.1 L248.5 291.4 L244.0 283.3 L240.2 275.0 L236.5 266.6 L232.8 258.2 L229.4 249.6 L228.4 240.7 L235.3 234.6 L244.5 231.2 L253.9 227.9 L263.1 224.9 L271.7 220.3 L271.4 212.0 L267.1 203.5 L263.3 195.4 L257.7 187.7 L250.4 182.0 L241.1 178.1 L232.1 174.3 L224.5 168.9 L218.1 161.7 L213.4 153.9 L207.5 146.5 L199.2 141.4 L190.2 137.5 L181.4 133.3 L172.7 129.0 L164.1 124.7 L155.1 120.5 L146.5 116.7 L137.4 112.5 L128.7 108.1 L120.3 103.3 L111.4 99.6 L101.5 100.1 L93.1 104.6 L85.7 110.9 L77.2 114.9 L67.6 113.7 L59.5 108.4 L56.0 99.9 L55.6 90.9 L55.7 81.9 L54.1 73.0 L49.8 64.9 L43.4 57.9 L37.7 50.4 L36.6 41.5 L40.2 33.0 L46.5 26.4 L55.3 22.1 L65.3 21.6 L74.4 24.6 L82.3 30.4 L88.7 37.1 L94.6 44.2 L101.8 50.6 L110.6 54.5 L120.3 56.7 L130.2 58.4 L140.1 59.8 L149.6 61.0 L159.6 62.4 L169.5 63.9 L179.4 65.4 L188.9 66.8 L198.8 68.2 L208.8 69.6 L218.4 70.8 L228.0 72.9 L235.1 79.2 L235.5 87.9 L231.5 96.4 L227.2 104.6 L222.5 112.3 L218.5 120.7 L219.3 129.5 L225.0 137.1 L233.1 142.3 L241.9 146.7 L250.4 151.3 L258.6 156.1 L266.9 160.9 L275.6 165.5 L284.4 170.1 L291.4 176.0 L295.5 184.6 L297.4 193.3 L301.8 201.2 L311.1 203.7 L318.9 198.8 L323.4 190.9 L329.6 183.8 L339.0 183.3 L347.6 188.0 L355.7 193.3 L363.7 198.7 L371.7 203.9 L379.9 208.9 L388.5 213.8 L395.7 219.6 L400.0 227.8 L399.3 236.9 L393.3 243.6 L385.1 248.7 L376.7 253.7 L368.5 258.6 L359.9 263.6 L351.4 268.4 L343.0 273.2 Z'
 const turns = [{ label: '1', x: 260.4, y: 301.4 }, { label: '2', x: 228.2, y: 240.5 }, { label: '3', x: 269.6, y: 222.6 }, { label: '4', x: 251.2, y: 182.8 }, { label: '5', x: 224.7, y: 169.1 }, { label: '6', x: 202.9, y: 143.9 }, { label: '7', x: 98.2, y: 100.9 }, { label: '8', x: 70.6, y: 114.5 }, { label: '9', x: 51.1, y: 67.2 }, { label: '10', x: 43, y: 29.4 }, { label: '11', x: 110.9, y: 54.6 }, { label: '12', x: 234, y: 76.7 }, { label: '13', x: 220.2, y: 117.6 }, { label: '14', x: 288, y: 172.2 }, { label: '15', x: 309.8, y: 203.8 }, { label: '16', x: 335.2, y: 181.7 }, { label: '17', x: 399.5, y: 224.8 }]
@@ -151,7 +151,7 @@ export default function LapCompanion() {
     <div className="section-heading"><h2 id="lap-title">Come along<br /><em>for a run.</em></h2><p>A footage-registered companion to the first Formula LGB 1300 onboard recording from Madras International Circuit, filmed in May 2023.</p></div>
     <div className="lap-grid">
       <div className="lap-video">
-        {consented ? <><div ref={host} className="lap-player-host" aria-label="Formula LGB 1300 onboard YouTube player" />{!ready && !error && <div className="lap-loading">Connecting to YouTube…</div>}<button type="button" className="lap-close" onClick={close}><X /> Close video</button></> : <button type="button" className="lap-load" onClick={() => setConsented(true)}><img src="/assets/media/video-thumbnails/GNboj6JfDeI.jpg" alt="Onboard view from a Formula LGB race car" width="480" height="360" /><span><Play weight="fill" /> Load the onboard video<small>YouTube connects only after this click</small></span></button>}
+        {consented ? <><div ref={host} className="lap-player-host" aria-label="Formula LGB 1300 onboard YouTube player" />{!ready && !error && <div className="lap-loading">Connecting to YouTube…</div>}<button type="button" className="lap-close" onClick={close}><X /> Close video</button></> : <button type="button" className="lap-load" onClick={() => setConsented(true)}><img src="/assets/media/video-thumbnails/GNboj6JfDeI.jpg" alt="Onboard view from a Formula LGB race car" width="480" height="360" /><span><Play /> Load the onboard video<small>YouTube connects only after this click</small></span></button>}
       </div>
       <div className="lap-map-panel">
         <div className="track-map" aria-label="Track position estimated from the video">

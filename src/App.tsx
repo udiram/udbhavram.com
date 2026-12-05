@@ -9,7 +9,7 @@ import {
   Plus,
   MagnifyingGlass,
   BookmarkSimple,
-} from '@phosphor-icons/react'
+} from './icons'
 import { lazy, Suspense, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import {
   imageAssets,

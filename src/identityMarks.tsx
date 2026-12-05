@@ -1,4 +1,4 @@
-import { BookOpen, Calculator, Car, Code, FirstAid, Heartbeat, Lightbulb, Medal, MicrophoneStage, PersonSimpleTaiChi, PianoKeys, Robot, Trophy, Translate } from '@phosphor-icons/react'
+import { BookOpen, Calculator, Car, Code, FirstAid, Heartbeat, Lightbulb, Medal, MicrophoneStage, PersonSimpleTaiChi, PianoKeys, Robot, Trophy, Translate } from './icons'
 
 type ActivityIcon = 'book' | 'calculator' | 'car' | 'code' | 'first-aid' | 'health' | 'idea' | 'medal' | 'microphone' | 'piano' | 'robot' | 'trophy' | 'translate' | 'yoga'
 type MarkDefinition = {
@@ -170,7 +170,7 @@ function resolveIdentityMark(label: string) {
 function ActivityVisual({ name }: { name: ActivityIcon }) {
   const icons = { book: BookOpen, calculator: Calculator, car: Car, code: Code, 'first-aid': FirstAid, health: Heartbeat, idea: Lightbulb, medal: Medal, microphone: MicrophoneStage, piano: PianoKeys, robot: Robot, trophy: Trophy, translate: Translate, yoga: PersonSimpleTaiChi }
   const Icon = icons[name]
-  return <Icon size={30} weight="duotone" aria-hidden="true" />
+  return <Icon size={30} aria-hidden="true" />
 }
 
 export function IdentityMark({ label, compact = false, contextual = false }: { label: string; compact?: boolean; contextual?: boolean }) {

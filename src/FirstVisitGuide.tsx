@@ -1,4 +1,4 @@
-import { ArrowRight, MagnifyingGlass } from '@phosphor-icons/react'
+import { ArrowRight, MagnifyingGlass } from './icons'
 import { useState, type FormEvent } from 'react'
 
 const stops = [
