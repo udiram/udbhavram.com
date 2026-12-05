@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, PointerEvent as ReactPointerEvent } from 'react'
-import viewerData from './ctViewerData.json'
+import { license, display, groups, structures, defaultContours, frames } from './ctViewerData.json'
 import { loadHu, loadLabels, structureAt } from './ctProbe'
 
 const CT_INTRO_FIRST_LINE = 'Most of my research starts with images like this one.'
@@ -8,12 +8,10 @@ const CT_INTRO_FIRST_LINE = 'Most of my research starts with images like this on
 type Preset = { id: string; label: string; windowWidthHu: number; windowLevelHu: number }
 type Probe = { x: number; y: number; hu: number | null; structure: string | null }
 
-const frames = viewerData.frames
-const { display, groups } = viewerData
 const presets = display.presets as Preset[]
 const crop = display.crop
 const pixelCount = crop.w * crop.h
-const structureLabel = new Map(viewerData.structures.map(item => [item.id, item.label]))
+const structureLabel = new Map(structures.map(item => [item.id, item.label]))
 const structureColour = new Map(groups.flatMap(group => group.structures.map(id => [id, group.colour] as const)))
 const primaryGroups = groups.filter(group => group.defaultOn)
 const moreGroups = groups.filter(group => !group.defaultOn)
@@ -55,7 +53,7 @@ export default function RealCtViewer() {
   const [visibleGroups, setVisibleGroups] = useState<string[]>(defaultGroups)
   const [opacity, setOpacity] = useState(85)
   const [hu, setHu] = useState<{ slice: number; values: Int16Array } | null>(null)
-  const [labels, setLabels] = useState<{ slice: number; contours: Record<string, string> }>({ slice: display.defaultIndex, contours: viewerData.defaultContours })
+  const [labels, setLabels] = useState<{ slice: number; contours: Record<string, string> }>({ slice: display.defaultIndex, contours: defaultContours })
   const [active, setActive] = useState(false)
   const [slowLoading, setSlowLoading] = useState(false)
   const [failed, setFailed] = useState(false)
@@ -336,7 +334,7 @@ export default function RealCtViewer() {
           <figcaption>
             <strong>Axial CT with official organ labels.</strong> Case <code>s0011</code>, TotalSegmentator dataset v2.0.1 (Wasserthal et al.), CC BY 4.0. De-identified public research data, not for diagnosis.
           </figcaption>
-          <p className="ct-credit"><span>{viewerData.license} · DOI 10.5281/zenodo.10047263</span><a href="/assets/ct-s0011/PROVENANCE.md">Source, license and preparation</a></p>
+          <p className="ct-credit"><span>{license} · DOI 10.5281/zenodo.10047263</span><a href="/assets/ct-s0011/PROVENANCE.md">Source, license and preparation</a></p>
         </figure>
       </div>
     </section>
