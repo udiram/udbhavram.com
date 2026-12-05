@@ -1,6 +1,6 @@
 # Vendored agent skills
 
-Copied from upstream at the pinned SHA; folder renamed to the id. Only text files (.md, .yaml/.yml, .json, .csv, .py, .js, .ts, .sh, .txt) up to 500 KB were kept. `agent-reach/SKILL.md` has one added READ-ONLY line after its frontmatter; no other file is modified. `terminal-browser` is intentionally not vendored.
+Copied from upstream at the pinned SHA; folder renamed to the id. Only text files (.md, .yaml/.yml, .json, .csv, .py, .js, .ts, .sh, .txt) up to 500 KB were kept. Local edits are listed below. `terminal-browser` is intentionally not vendored.
 
 | id | upstream repo | SHA | source path | files skipped (and why) |
 |---|---|---|---|---|
@@ -31,3 +31,10 @@ Copied from upstream at the pinned SHA; folder renamed to the id. Only text file
 | uupm-brand | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `6bebbb9` | `.claude/skills/brand` | not an allowlisted text type: `scripts/extract-colors.cjs`, `scripts/validate-asset.cjs`, `scripts/inject-brand-context.cjs`, `scripts/sync-brand-to-tokens.cjs` |
 | uupm-slides | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `6bebbb9` | `.claude/skills/slides` | none |
 | agent-reach | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | `8d9ecc1` | `agent_reach/skill` | none |
+
+## Local edits
+
+- `agent-reach/SKILL.md`: added the READ-ONLY line directly after the frontmatter.
+- `name:` frontmatter renamed to match the folder: `uupm-brand`, `uupm-design`, `uupm-design-system`, `uupm-slides` (upstream `brand`, `design`, `design-system`, `slides` collide with other tools' built-in skills).
+- Not vendored: `design-taste-frontend/assets/` (its .mjs scripts were skipped), and the upstream unit tests in `scripts/tests/` of ui-ux-pro-max, uupm-design, uupm-design-system, uupm-brand and ui-styling.
+- The .cjs scripts in uupm-brand and uupm-design-system were skipped, so those two skills are guidance-only here.
