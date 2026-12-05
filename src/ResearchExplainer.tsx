@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Check, Warning } from '@phosphor-icons/react'
+import { Check, Warning } from './icons'
 
 type Lens = 'rules' | 'meaning' | 'decision'
 

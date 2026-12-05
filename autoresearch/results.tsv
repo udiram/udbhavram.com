@@ -1,0 +1,8 @@
+iter	commit	metric	delta_vs_best	status	description	seconds
+0	4b53ab6	225586	0	keep	baseline (Node 22.23.5, PLAYWRIGHT_CHANNEL=chromium; matches box measurement)	100
+1	89210e6	224711	-875	keep	named imports from lapTelemetry.json in LapCompanion so unused top-level keys (method, steeringReviews, events, lapCrossings) tree-shake	99
+2	4121134	224021	-690	keep	named imports from ctViewerData.json, presentations.json and public-cv-manifest.json so unused top-level keys tree-shake	107
+3	4121134	NA	NA	gate_fail	single-weight local copies of the 33 Phosphor icons used (src/icons.tsx) instead of @phosphor-icons/react; HTML fingerprint failed: missing default width/height 1em from IconContext	15
+4	19cb2be	209025	-14996	keep	single-weight local copies of the 33 Phosphor icons used (src/icons.tsx, default size 1em) instead of @phosphor-icons/react; identical SVG markup	102
+5	69c9f29	208369	-656	keep	drop CSS rules whose only selectors are classes no component renders (current-note, collection-content, study-title-line, engineering-notes, recent-story-grid, lap-progress, ...)	97
+6	5f080b0	208067	-302	keep	drop CSS rules for more classes no component renders (archive-section, archive-disclosure, archive-content, archive-merge-map, software-project(s), software-number, project-record-heading)	96
