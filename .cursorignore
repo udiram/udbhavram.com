@@ -1,0 +1,4 @@
+# Hard block for Cursor Agent: these files are excluded from search, reads and @-mentions.
+# Terminal and MCP tools still reach them.
+.agents/skills/*/data/
+public/assets/**/*.bin
