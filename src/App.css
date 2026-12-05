@@ -277,33 +277,6 @@ figcaption {
 .text-link:hover {
   color: var(--green);
 }
-.current-note {
-  grid-column: 1/-1;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 28px 0;
-  display: flex;
-  gap: 40px;
-  align-items: center;
-}
-.current-note > span {
-  font-size: 12px;
-  letter-spacing: 1.6px;
-  text-transform: uppercase;
-  color: var(--green);
-}
-.current-note p {
-  font-family: var(--sans);
-  font-size: 24px;
-  line-height: 1.4;
-  color: var(--ink);
-}
-.current-note p span {
-  font-family: Arial;
-  font-size: 16px;
-  color: var(--line);
-  padding-inline: 10px;
-}
 .section-heading {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -682,12 +655,6 @@ details[open] > summary > svg {
 .collection h3 {
   font-size: 24px;
 }
-.collection-content {
-  padding-bottom: 30px;
-}
-.collection-content > section {
-  padding: 20px 0;
-}
 .collection h4 {
   font-size: 16px;
   font-weight: 600;
@@ -812,8 +779,6 @@ details[open] > summary > svg {
 .skip-link:focus {
   top: 12px;
 }
-@media (min-width: 1600px) {
-}
 @media (max-width: 1100px) {
   .wrap,
   .header-inner {
@@ -830,12 +795,6 @@ details[open] > summary > svg {
     gap: 14px;
   }
   .search-trigger span,.search-trigger kbd,.reading-list-label{display:none}
-  .current-note {
-    gap: 25px;
-  }
-  .current-note p {
-    font-size: 21px;
-  }
   .life-feature {
     gap: 35px;
   }
@@ -906,26 +865,6 @@ details[open] > summary > svg {
     font-size: 14px;
     padding-inline: 18px;
     gap: 20px;
-  }
-  .current-note {
-    display: block;
-    padding: 22px 0;
-    margin-top: 4px;
-  }
-  .current-note > span {
-    font-size: 12px;
-    letter-spacing: 1.3px;
-  }
-  .current-note p {
-    font-size: 21px;
-    margin-top: 10px;
-    line-height: 1.5;
-  }
-  .current-note p span {
-    display: none;
-  }
-  .current-note p {
-    max-width: 330px;
   }
   .section {
     padding-block: 62px;
