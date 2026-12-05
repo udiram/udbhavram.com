@@ -1,4 +1,4 @@
-import { ArrowUpRight } from '@phosphor-icons/react'
+import { ArrowUpRight } from './icons'
 import { conferenceProjects, ctForgeProject, workbenchProjects, type SoftwareProject } from './softwareContent'
 
 const featuredProjects = [

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Play, X } from '@phosphor-icons/react'
+import { Play, X } from './icons'
 import { source, laps, registration, samples } from './lapTelemetry.json'
 
 type PlayerState = -1 | 0 | 1 | 2 | 3 | 5
@@ -151,7 +151,7 @@ export default function LapCompanion() {
     <div className="section-heading"><h2 id="lap-title">Come along<br /><em>for a run.</em></h2><p>A footage-registered companion to the first Formula LGB 1300 onboard recording from Madras International Circuit, filmed in May 2023.</p></div>
     <div className="lap-grid">
       <div className="lap-video">
-        {consented ? <><div ref={host} className="lap-player-host" aria-label="Formula LGB 1300 onboard YouTube player" />{!ready && !error && <div className="lap-loading">Connecting to YouTube…</div>}<button type="button" className="lap-close" onClick={close}><X /> Close video</button></> : <button type="button" className="lap-load" onClick={() => setConsented(true)}><img src="/assets/media/video-thumbnails/GNboj6JfDeI.jpg" alt="Onboard view from a Formula LGB race car" width="480" height="360" /><span><Play weight="fill" /> Load the onboard video<small>YouTube connects only after this click</small></span></button>}
+        {consented ? <><div ref={host} className="lap-player-host" aria-label="Formula LGB 1300 onboard YouTube player" />{!ready && !error && <div className="lap-loading">Connecting to YouTube…</div>}<button type="button" className="lap-close" onClick={close}><X /> Close video</button></> : <button type="button" className="lap-load" onClick={() => setConsented(true)}><img src="/assets/media/video-thumbnails/GNboj6JfDeI.jpg" alt="Onboard view from a Formula LGB race car" width="480" height="360" /><span><Play /> Load the onboard video<small>YouTube connects only after this click</small></span></button>}
       </div>
       <div className="lap-map-panel">
         <div className="track-map" aria-label="Track position estimated from the video">

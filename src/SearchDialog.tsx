@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { KeyboardEvent as ReactKeyboardEvent } from 'react'
-import { ArrowRight, MagnifyingGlass, X } from '@phosphor-icons/react'
+import { ArrowRight, MagnifyingGlass, X } from './icons'
 import type { ContentKind } from './contentRegistry'
 import SaveButton from './SaveButton'
 import { rankContent } from './searchRanking'

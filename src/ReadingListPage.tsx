@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react'
-import { ArrowLeft, Copy, Trash } from '@phosphor-icons/react'
+import { ArrowLeft, Copy, Trash } from './icons'
 import { publicContentById } from './contentRegistry'
 import { READING_LIST_LIMIT, useReadingList } from './ReadingListContext'
 

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { DownloadSimple, LinkSimple, MagnifyingGlass, Shuffle, SlidersHorizontal, X } from '@phosphor-icons/react'
+import { DownloadSimple, LinkSimple, MagnifyingGlass, Shuffle, SlidersHorizontal, X } from './icons'
 import { archiveRecords, archiveStats, legacyArchiveTargetIds, legacyCollectionQueryForPath, type ArchiveRecord } from './archiveData'
 import { cvPath } from './expandedContent'
 import SaveButton from './SaveButton'

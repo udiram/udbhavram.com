@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
-import { ArrowLeft, ArrowUpRight, MagnifyingGlass } from '@phosphor-icons/react'
+import { ArrowLeft, ArrowUpRight, MagnifyingGlass } from './icons'
 import { awardRecords, experienceRecords, projectRecords, type AwardRecord, type ExperienceRecord, type ProjectRecord } from './identityContent'
 import SaveButton from './SaveButton'
 import { IdentityMark } from './identityMarks'

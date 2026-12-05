@@ -1,4 +1,4 @@
-import { ArrowUpRight } from '@phosphor-icons/react'
+import { ArrowUpRight } from './icons'
 import { conferenceProjects, scoutProject, workbenchProjects, type SoftwareProject } from './softwareContent'
 import ScoutShot from './ScoutShot'
 import SaveButton from './SaveButton'

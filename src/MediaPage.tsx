@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowLeft, Play, ArrowUpRight } from '@phosphor-icons/react'
+import { ArrowLeft, Play, ArrowUpRight } from './icons'
 import media from './mediaContent.json'
 import './MediaPage.css'
 import LapCompanion from './LapCompanion'
@@ -19,7 +19,7 @@ function Video({ video: v, compact = false }: { video: typeof media.videos[numbe
   const relationship = 'relationship' in v ? v.relationship : undefined
   return <article className="media-video" id={v.id} tabIndex={-1} data-media-video>
     <div className={`video-stage video-${v.topic === 'Motorsport' ? 'driving' : 'talk'}`}>
-      {loaded ? <iframe src={v.embed_url} title={v.title} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /> : <button className="video-load" onClick={() => setLoaded(true)} aria-label={`Load YouTube video: ${v.title}`}><img src={`/assets/media/video-thumbnails/${v.video_id}.jpg`} alt="" width="480" height="360" loading="lazy" /><span><Play size={32} weight="fill" /><b>Load video</b><small>{v.duration} · YouTube</small></span></button>}
+      {loaded ? <iframe src={v.embed_url} title={v.title} allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /> : <button className="video-load" onClick={() => setLoaded(true)} aria-label={`Load YouTube video: ${v.title}`}><img src={`/assets/media/video-thumbnails/${v.video_id}.jpg`} alt="" width="480" height="360" loading="lazy" /><span><Play size={32} /><b>Load video</b><small>{v.duration} · YouTube</small></span></button>}
     </div>
     <div className="video-caption"><span className="meta">{compact && relationship ? relationship : v.topic} · {v.duration}</span><h3>{v.title}</h3>{!compact && <><p>{v.summary}</p><p className="media-date">Uploaded {date(v.upload_date)}{v.event_date && <><br />{v.topic === 'Motorsport' ? 'Driven' : 'Event'}: {date(v.event_date)}</>}</p></>}<div className="card-actions"><a className="text-link" href={v.url}>Watch on YouTube <ArrowUpRight /></a>{!compact && <SaveButton id={`media:video:${v.id}`} compact />}</div>{loaded && <button className="video-unload" onClick={() => setLoaded(false)}>Close video</button>}{!compact && <Connections pages={v.related_pages} />}</div>
   </article>

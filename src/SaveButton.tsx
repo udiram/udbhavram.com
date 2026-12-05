@@ -1,4 +1,4 @@
-import { BookmarkSimple, Check } from '@phosphor-icons/react'
+import { BookmarkSimple, Check } from './icons'
 import { distinctTitle, publicContentById } from './contentRegistry'
 import { useReadingList } from './ReadingListContext'
 
