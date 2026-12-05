@@ -618,30 +618,6 @@ details[open] > summary > svg {
 .home-award-list > a:hover h3 {
   color: var(--green);
 }
-.archive-section {
-  padding-bottom: 80px;
-}
-.archive-disclosure {
-  border-block: 1px solid var(--line);
-}
-.archive-disclosure > summary {
-  padding: 30px 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-.archive-disclosure h2 {
-  font-size: 24px;
-  letter-spacing: -0.035em;
-}
-.archive-disclosure summary p {
-  font-size: 14px;
-  margin-top: 8px;
-}
-.archive-content {
-  padding: 10px 0 30px;
-}
 .collection {
   border-top: 1px solid var(--line);
 }
@@ -1000,15 +976,6 @@ details[open] > summary > svg {
   }
   .home-award-list h3 {
     font-size: 28px;
-  }
-  .archive-section {
-    padding-bottom: 54px;
-  }
-  .archive-disclosure h2 {
-    font-size: 27px;
-  }
-  .archive-disclosure > summary {
-    padding-block: 26px;
   }
   .collection ul {
     grid-template-columns: 1fr;
