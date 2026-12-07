@@ -2,3 +2,5 @@
 # Terminal and MCP tools still reach them.
 .agents/skills/*/data/
 public/assets/**/*.bin
+src/lapTelemetry.json
+public/assets/**/manifest.json
