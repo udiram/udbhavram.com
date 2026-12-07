@@ -17,6 +17,11 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Large json/bin files are in .cursorignore
+        run: |
+          git ls-tree -r -l HEAD | awk '$4>100000 && $5 ~ /\.(json|bin)$/{print $5}' | sort > big.txt
+          git ls-files -ci --exclude-from=.cursorignore | sort > ign.txt
+          comm -23 big.txt ign.txt | grep . && exit 1 || true
       - run: npm ci
       - run: npm run lint
       - run: npm run build
