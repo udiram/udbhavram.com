@@ -181,7 +181,7 @@ try {
       await page.keyboard.press('2')
       await page.locator('.hero a.button').first().focus()
       await page.keyboard.press('3')
-      await page.waitForTimeout(150)
+      await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
       assert.equal(await canvas.getAttribute('data-preset'), 'liver', 'keys outside the viewer do not change the preset')
       await viewer.focus()
       await page.keyboard.press('Tab')

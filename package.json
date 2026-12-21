@@ -29,6 +29,7 @@
     "test:discovery": "node scripts/test-discovery.mjs",
     "test:curation": "node scripts/test-curation-archive.mjs",
     "test:phantom": "node scripts/test-shepp-logan.mjs",
+    "test:social": "node scripts/test-social-metadata.mjs",
     "test:uiux": "node scripts/test-uiux-audit.mjs"
   },
   "dependencies": {

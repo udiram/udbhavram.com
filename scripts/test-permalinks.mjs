@@ -19,8 +19,8 @@ try {
     await page.goto(`${base}/collection/research-record#astro-2026-3104`)
     await page.waitForFunction(() => document.activeElement?.dataset.recordId === 'presentation:astro-2026-3104')
     await page.goto(`${base}/archive`)
-    if (width <= 760) { await page.getByRole('button', { name: 'Filters', exact: true }).click(); await page.waitForTimeout(250) }
     const category = page.locator('.archive-filter-group').filter({ has: page.locator('legend', { hasText: 'Category' }) })
+    if (width <= 760) { await page.getByRole('button', { name: 'Filters', exact: true }).click(); await category.waitFor({ state: 'visible' }) }
     await category.getByRole('button', { name: /^Study\b/ }).click()
     await page.locator('.archive-filter-group').filter({ has: page.locator('legend', { hasText: 'Year' }) }).getByRole('button', { name: /^2026\b/ }).click()
     await page.goBack(); await page.waitForFunction(() => !new URL(location.href).searchParams.has('year'))
